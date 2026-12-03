@@ -1,0 +1,1868 @@
+<!doctype html>
+<html class="dark" lang="en" data-shell="admin">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="web_dashboard" name="shell-type" />
+    <title>Anis Bahar Origin CMS — Experience Manager</title>
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <meta name="theme-color" content="#131313" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="favicon.png" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&amp;family=Manrope:wght@300;400;500;600;700&amp;family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+  </head>
+  <body
+    data-shell="admin"
+    class="bg-surface min-h-screen text-on-surface flex flex-col font-body selection:bg-primary-container selection:text-charcoal-dark"
+  >
+    <!-- TOP BAR / HEADER -->
+    <header
+      class="sticky top-0 z-50 bg-[#161616]/90 backdrop-blur-md border-b border-white/[0.08] px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between transition-colors"
+    >
+      <div class="flex items-center space-x-4 lg:space-x-8">
+        <a class="flex items-center group py-1" href="/" title="Back to Live Storefront">
+          <div class="h-12 flex items-center">
+            <img
+              alt="Anis Bahar Coffee"
+              class="h-11 md:h-12 w-auto object-contain"
+              src="logo.png"
+            />
+          </div>
+        </a>
+        <div class="h-6 w-px bg-white/[0.08] hidden md:block"></div>
+        <div class="hidden md:flex items-center space-x-3 text-sm">
+          <span class="text-muted-gray tracking-wide">Origin CMS</span>
+          <span class="text-white/20 text-xs">/</span>
+          <span class="text-soft-sand font-medium tracking-wide">Full Experience Manager</span>
+          <span
+            id="connection-badge"
+            class="inline-flex items-center gap-1.5 ml-3 px-2.5 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-medium"
+          >
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+            Live API Connected
+          </span>
+        </div>
+      </div>
+
+      <!-- Right Actions -->
+      <div class="flex items-center space-x-2 sm:space-x-4">
+        <div
+          id="save-status-pill"
+          class="hidden lg:flex items-center gap-2 bg-surface-container-low px-3 py-1.5 rounded-lg border border-white/[0.06] text-xs text-muted-gray"
+        >
+          <span class="material-symbols-outlined text-sm text-primary">schedule</span>
+          <span id="save-status-text">Synced with database</span>
+        </div>
+        <a
+          class="inline-flex items-center gap-2 px-3 sm:px-4 py-2 rounded-lg text-xs sm:text-sm text-on-surface-variant hover:text-white bg-surface-container hover:bg-surface-container-high border border-white/[0.08] transition-all"
+          href="/"
+          target="_blank"
+        >
+          <span class="material-symbols-outlined text-base">visibility</span>
+          <span class="hidden sm:inline">Preview Live Site</span>
+        </a>
+        <button
+          id="publish-btn"
+          type="button"
+          class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 rounded-lg text-xs sm:text-sm font-medium tracking-wide bg-primary-container hover:bg-primary text-charcoal-dark transition-all shadow-lg shadow-black/30 active:scale-[0.98]"
+        >
+          <span class="material-symbols-outlined text-base font-semibold">rocket_launch</span>
+          <span>Publish Live</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- SECONDARY BAR: Spacious Tabs & Summary Stats -->
+    <div class="bg-surface-dim border-b border-white/[0.06] px-4 sm:px-6 lg:px-8 pt-4 pb-0">
+      <div class="max-w-7xl mx-auto flex flex-col xl:flex-row xl:items-end justify-between gap-4">
+        <nav id="cms-tabs" class="flex items-center space-x-1 sm:space-x-2 overflow-x-auto -mb-px">
+          <button
+            type="button"
+            data-tab="hero"
+            class="cms-tab-btn border-b-2 border-primary text-primary font-medium px-3.5 py-3 text-xs sm:text-sm tracking-wide flex items-center gap-2 transition-colors whitespace-nowrap"
+          >
+            <span class="material-symbols-outlined text-base">motion_mode</span>
+            Hero &amp; Motion
+          </button>
+          <button
+            type="button"
+            data-tab="story"
+            class="cms-tab-btn border-b-2 border-transparent text-muted-gray hover:text-on-surface font-normal px-3.5 py-3 text-xs sm:text-sm tracking-wide flex items-center gap-2 transition-colors whitespace-nowrap"
+          >
+            <span class="material-symbols-outlined text-base">auto_stories</span>
+            Story &amp; Journey
+          </button>
+          <button
+            type="button"
+            data-tab="farm"
+            class="cms-tab-btn border-b-2 border-transparent text-muted-gray hover:text-on-surface font-normal px-3.5 py-3 text-xs sm:text-sm tracking-wide flex items-center gap-2 transition-colors whitespace-nowrap"
+          >
+            <span class="material-symbols-outlined text-base">terrain</span>
+            Farm &amp; Processing
+          </button>
+          <button
+            type="button"
+            data-tab="quality"
+            class="cms-tab-btn border-b-2 border-transparent text-muted-gray hover:text-on-surface font-normal px-3.5 py-3 text-xs sm:text-sm tracking-wide flex items-center gap-2 transition-colors whitespace-nowrap"
+          >
+            <span class="material-symbols-outlined text-base">science</span>
+            Quality &amp; Cupping
+          </button>
+          <button
+            type="button"
+            data-tab="lots"
+            class="cms-tab-btn border-b-2 border-transparent text-muted-gray hover:text-on-surface font-normal px-3.5 py-3 text-xs sm:text-sm tracking-wide flex items-center gap-2 transition-colors whitespace-nowrap"
+          >
+            <span class="material-symbols-outlined text-base">inventory_2</span>
+            Export Lots
+          </button>
+          <button
+            type="button"
+            data-tab="journal"
+            class="cms-tab-btn border-b-2 border-transparent text-muted-gray hover:text-on-surface font-normal px-3.5 py-3 text-xs sm:text-sm tracking-wide flex items-center gap-2 transition-colors whitespace-nowrap"
+          >
+            <span class="material-symbols-outlined text-base">newspaper</span>
+            Journal &amp; CTA
+          </button>
+          <button
+            type="button"
+            data-tab="trade"
+            class="cms-tab-btn border-b-2 border-transparent text-muted-gray hover:text-on-surface font-normal px-3.5 py-3 text-xs sm:text-sm tracking-wide flex items-center gap-2 transition-colors whitespace-nowrap"
+          >
+            <span class="material-symbols-outlined text-base">local_shipping</span>
+            Trade &amp; Inquiries
+            <span
+              id="inquiries-count-pill"
+              class="hidden ml-1 px-2 py-0.5 text-[11px] rounded-full bg-primary/20 text-primary font-mono"
+            >
+              0
+            </span>
+          </button>
+        </nav>
+
+        <div class="hidden xl:flex items-center gap-2.5 pb-2.5 shrink-0">
+          <div
+            class="px-3 py-1.5 rounded-full bg-surface-container border border-white/[0.06] text-xs flex items-center gap-2"
+          >
+            <span class="text-muted-gray">Active Lots:</span>
+            <span id="stat-lots-count" class="text-soft-sand font-medium">3 Active</span>
+          </div>
+          <div
+            class="px-3 py-1.5 rounded-full bg-surface-container border border-white/[0.06] text-xs flex items-center gap-2"
+          >
+            <span class="text-muted-gray">Inquiries:</span>
+            <span id="stat-inquiries-count" class="text-primary font-medium">0 Recorded</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN WORKSPACE -->
+    <main class="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+        <!-- EDITOR CANVAS (Cols 1-8) -->
+        <div class="lg:col-span-8 space-y-10">
+          <!-- ==================== TAB 1: HERO & VISUAL MOTION ==================== -->
+          <div id="tab-hero" class="tab-panel active space-y-8">
+            <div
+              class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 border-b border-white/[0.08] pb-5"
+            >
+              <div>
+                <span
+                  class="text-xs uppercase tracking-widest text-primary-container font-semibold"
+                >
+                  Section 01 • Hero Experience
+                </span>
+                <h1 class="font-headline text-2xl sm:text-4xl text-warm-ivory mt-1">
+                  Hero Experience &amp; Atmospheric Motion
+                </h1>
+              </div>
+              <span class="bg-surface-container px-2.5 py-1 rounded text-primary text-xs font-mono">
+                #hero-viewport
+              </span>
+            </div>
+
+            <section
+              class="bg-surface-container-low rounded-2xl border border-white/[0.08] p-6 sm:p-8 space-y-6"
+            >
+              <div class="flex items-center justify-between">
+                <h2
+                  class="font-headline text-xl sm:text-2xl text-on-surface flex items-center gap-3"
+                >
+                  <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+                  Editorial Typography &amp; Narrative
+                </h2>
+                <button
+                  type="button"
+                  onclick="window.saveSection('hero')"
+                  class="px-3.5 py-1.5 rounded-lg bg-surface-container hover:bg-primary-container hover:text-charcoal-dark text-xs uppercase font-semibold text-primary transition-colors"
+                >
+                  Save Hero
+                </button>
+              </div>
+              <div class="space-y-2">
+                <label class="block text-xs uppercase tracking-wider text-muted-gray font-medium">
+                  Top Eyebrow Badge
+                </label>
+                <input
+                  id="hero-eyebrow"
+                  class="w-full bg-surface-container px-4 py-3 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                  type="text"
+                />
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <div class="space-y-2">
+                  <label class="block text-xs uppercase tracking-wider text-muted-gray font-medium">
+                    Headline Lead
+                  </label>
+                  <input
+                    id="hero-headline-lead"
+                    class="w-full bg-surface-container px-4 py-3 rounded-xl border border-white/[0.08] font-bold text-lg text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-2">
+                  <label class="block text-xs uppercase tracking-wider text-muted-gray font-medium">
+                    Headline Accent (Serif Italic)
+                  </label>
+                  <input
+                    id="hero-headline-accent"
+                    class="w-full bg-surface-container px-4 py-3 rounded-xl border border-white/[0.08] font-headline italic text-xl text-primary"
+                    type="text"
+                  />
+                </div>
+              </div>
+              <div class="space-y-2">
+                <div class="flex justify-between items-center">
+                  <label class="block text-xs uppercase tracking-wider text-muted-gray font-medium">
+                    Manifesto &amp; Mission Narrative
+                  </label>
+                  <span id="hero-narrative-count" class="text-[11px] text-muted-gray">0 chars</span>
+                </div>
+                <textarea
+                  id="hero-narrative"
+                  class="w-full bg-surface-container p-4 rounded-xl border border-white/[0.08] text-sm leading-relaxed text-on-surface resize-none"
+                  rows="3"
+                ></textarea>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-5 pt-2 border-t border-white/[0.06]">
+                <div
+                  class="bg-surface-container/60 p-4 rounded-xl border border-white/[0.06] space-y-3"
+                >
+                  <span class="text-xs uppercase font-semibold tracking-wider text-primary block">
+                    Primary CTA
+                  </span>
+                  <input
+                    id="hero-primary-cta-text"
+                    placeholder="Button Text"
+                    class="w-full bg-surface-container-low px-3.5 py-2 rounded-lg border border-white/[0.06] text-xs font-semibold text-on-surface"
+                    type="text"
+                  />
+                  <input
+                    id="hero-primary-cta-link"
+                    placeholder="#export-lots"
+                    class="w-full bg-surface-container-low px-3.5 py-2 rounded-lg border border-white/[0.06] text-xs font-mono text-primary"
+                    type="text"
+                  />
+                </div>
+                <div
+                  class="bg-surface-container/60 p-4 rounded-xl border border-white/[0.06] space-y-3"
+                >
+                  <span
+                    class="text-xs uppercase font-semibold tracking-wider text-on-surface block"
+                  >
+                    Secondary CTA
+                  </span>
+                  <input
+                    id="hero-secondary-cta-text"
+                    placeholder="Button Text"
+                    class="w-full bg-surface-container-low px-3.5 py-2 rounded-lg border border-white/[0.06] text-xs font-semibold text-on-surface"
+                    type="text"
+                  />
+                  <input
+                    id="hero-secondary-cta-link"
+                    placeholder="#company-intro"
+                    class="w-full bg-surface-container-low px-3.5 py-2 rounded-lg border border-white/[0.06] text-xs font-mono text-primary"
+                    type="text"
+                  />
+                </div>
+              </div>
+            </section>
+
+            <!-- WebGL Shader Controls -->
+            <section
+              class="bg-surface-container-low rounded-2xl border border-white/[0.08] p-6 sm:p-8 space-y-6"
+            >
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <h2
+                    class="font-headline text-xl sm:text-2xl text-on-surface flex items-center gap-3"
+                  >
+                    <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+                    WebGL Mist &amp; Atmospheric Shader
+                  </h2>
+                  <p class="text-muted-gray text-xs mt-1">
+                    Simulates high-altitude cloud cover across the Ethiopian mountain terroir.
+                  </p>
+                </div>
+                <label class="inline-flex items-center cursor-pointer select-none">
+                  <input id="hero-shader-live" checked="" class="sr-only peer" type="checkbox" />
+                  <div
+                    class="relative w-11 h-6 bg-surface-container-highest rounded-full peer peer-checked:after:translate-x-full after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"
+                  ></div>
+                  <span
+                    id="shader-live-label"
+                    class="ml-3 text-xs uppercase tracking-wider font-semibold text-primary"
+                  >
+                    Shader Live
+                  </span>
+                </label>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div
+                  class="bg-surface-container/60 p-5 rounded-xl border border-white/[0.06] space-y-3"
+                >
+                  <div class="flex justify-between items-center">
+                    <span class="text-xs uppercase tracking-wider text-muted-gray font-medium">
+                      Mist Density
+                    </span>
+                    <span
+                      class="text-sm font-semibold text-primary font-mono"
+                      id="mist-density-readout"
+                    >
+                      65%
+                    </span>
+                  </div>
+                  <input
+                    id="hero-mist-density"
+                    class="w-full h-1.5 bg-surface-container-highest rounded-lg appearance-none cursor-pointer accent-[#b68b60]"
+                    max="100"
+                    min="10"
+                    type="range"
+                    value="65"
+                  />
+                </div>
+                <div
+                  class="bg-surface-container/60 p-5 rounded-xl border border-white/[0.06] space-y-3"
+                >
+                  <div class="flex justify-between items-center">
+                    <span class="text-xs uppercase tracking-wider text-muted-gray font-medium">
+                      Kinetic Drift Speed
+                    </span>
+                    <span
+                      class="text-sm font-semibold text-primary font-mono"
+                      id="drift-speed-readout"
+                    >
+                      0.12x
+                    </span>
+                  </div>
+                  <input
+                    id="hero-drift-speed"
+                    class="w-full h-1.5 bg-surface-container-highest rounded-lg appearance-none cursor-pointer accent-[#b68b60]"
+                    max="0.40"
+                    min="0.04"
+                    step="0.01"
+                    type="range"
+                    value="0.12"
+                  />
+                </div>
+              </div>
+              <div class="space-y-3">
+                <span class="block text-xs uppercase tracking-wider text-muted-gray font-medium">
+                  Atmosphere Grading Tint
+                </span>
+                <div id="grading-presets" class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                  <button
+                    type="button"
+                    data-grading="Bahar Tan &amp; Smoke"
+                    class="grading-btn flex items-center gap-3 p-3.5 rounded-xl bg-surface-container border-2 border-primary/70 text-left transition-all"
+                  >
+                    <span class="w-4 h-4 rounded-full bg-primary-container shrink-0"></span>
+                    <div>
+                      <span class="block text-xs font-semibold text-on-surface">
+                        Bahar Tan &amp; Smoke
+                      </span>
+                      <span class="block text-[11px] text-muted-gray">Warm Highlands</span>
+                    </div>
+                  </button>
+                  <button
+                    type="button"
+                    data-grading="Basalt Terracotta"
+                    class="grading-btn flex items-center gap-3 p-3.5 rounded-xl bg-surface-container/50 border border-white/[0.08] text-left transition-all"
+                  >
+                    <span class="w-4 h-4 rounded-full bg-[#7a4c38] shrink-0"></span>
+                    <div>
+                      <span class="block text-xs font-semibold text-on-surface">
+                        Basalt Terracotta
+                      </span>
+                      <span class="block text-[11px] text-muted-gray">Clay Earth Soils</span>
+                    </div>
+                  </button>
+                  <button
+                    type="button"
+                    data-grading="Carbon Minimal"
+                    class="grading-btn flex items-center gap-3 p-3.5 rounded-xl bg-surface-container/50 border border-white/[0.08] text-left transition-all"
+                  >
+                    <span class="w-4 h-4 rounded-full bg-[#3d3d3d] shrink-0"></span>
+                    <div>
+                      <span class="block text-xs font-semibold text-on-surface">
+                        Carbon Minimal
+                      </span>
+                      <span class="block text-[11px] text-muted-gray">Monochrome Luxury</span>
+                    </div>
+                  </button>
+                </div>
+              </div>
+              <div class="space-y-2">
+                <label class="block text-xs uppercase tracking-wider text-muted-gray font-medium">
+                  Hero Background Image URL
+                </label>
+                <div class="flex flex-col sm:flex-row gap-3 items-center">
+                  <div
+                    class="w-16 h-12 rounded-lg bg-surface-container-lowest overflow-hidden shrink-0 border border-white/[0.08]"
+                  >
+                    <img
+                      id="hero-bg-thumb"
+                      alt="Hero Background"
+                      class="w-full h-full object-cover"
+                      src=""
+                    />
+                  </div>
+                  <input
+                    id="hero-bg-url"
+                    class="flex-1 w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-xs font-mono text-on-surface-variant"
+                    type="url"
+                  />
+                </div>
+              </div>
+            </section>
+
+            <!-- Hero Provenance Badges -->
+            <section
+              class="bg-surface-container-low rounded-2xl border border-white/[0.08] p-6 sm:p-8 space-y-5"
+            >
+              <div class="flex items-center justify-between">
+                <div>
+                  <h2
+                    class="font-headline text-xl sm:text-2xl text-on-surface flex items-center gap-3"
+                  >
+                    <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+                    Hero Provenance Badges
+                  </h2>
+                  <p class="text-muted-gray text-xs mt-1">
+                    Displayed across the hero footer status bar.
+                  </p>
+                </div>
+                <button
+                  id="add-badge-btn"
+                  type="button"
+                  class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high border border-white/[0.08] text-xs text-primary"
+                >
+                  <span class="material-symbols-outlined text-sm">add</span>
+                  <span>Add Badge</span>
+                </button>
+              </div>
+              <div id="badges-list" class="space-y-3"></div>
+            </section>
+          </div>
+
+          <!-- ==================== TAB 2: STORY, PILLARS & JOURNEY (SECTIONS 2 & 3) ==================== -->
+          <div id="tab-story" class="tab-panel space-y-8">
+            <div
+              class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 border-b border-white/[0.08] pb-5"
+            >
+              <div>
+                <span
+                  class="text-xs uppercase tracking-widest text-primary-container font-semibold"
+                >
+                  Sections 02 &amp; 03 • Company Intro &amp; Journey
+                </span>
+                <h1 class="font-headline text-2xl sm:text-4xl text-warm-ivory mt-1">
+                  Company Story, 3 Pillars &amp; 6-Step Journey
+                </h1>
+              </div>
+              <span class="bg-surface-container px-2.5 py-1 rounded text-primary text-xs font-mono">
+                #company-intro
+              </span>
+            </div>
+
+            <!-- Section 2: Company Intro & Pillars -->
+            <section
+              class="bg-surface-container-low rounded-2xl border border-white/[0.08] p-6 sm:p-8 space-y-6"
+            >
+              <div class="flex items-center justify-between">
+                <h2
+                  class="font-headline text-xl sm:text-2xl text-on-surface flex items-center gap-3"
+                >
+                  <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+                  Section 02: Company Introduction &amp; 3 Pillars
+                </h2>
+                <button
+                  type="button"
+                  onclick="window.saveSection('company')"
+                  class="px-3.5 py-1.5 rounded-lg bg-primary-container hover:bg-primary text-charcoal-dark text-xs uppercase font-semibold transition-colors"
+                >
+                  Save Company
+                </button>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <div class="space-y-1.5 md:col-span-2">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">Eyebrow</label>
+                  <input
+                    id="company-eyebrow"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Headline Lead
+                  </label>
+                  <input
+                    id="company-headline-lead"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Headline Italic
+                  </label>
+                  <input
+                    id="company-headline-accent"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm italic text-primary"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5 md:col-span-2">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Introduction Paragraph
+                  </label>
+                  <textarea
+                    id="company-intro-text"
+                    rows="3"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                  ></textarea>
+                </div>
+              </div>
+              <div
+                id="company-pillars-editor"
+                class="space-y-4 pt-2 border-t border-white/[0.06]"
+              ></div>
+            </section>
+
+            <!-- Section 3: 6-Step Journey -->
+            <section
+              class="bg-surface-container-low rounded-2xl border border-white/[0.08] p-6 sm:p-8 space-y-6"
+            >
+              <div class="flex items-center justify-between">
+                <h2
+                  class="font-headline text-xl sm:text-2xl text-on-surface flex items-center gap-3"
+                >
+                  <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+                  Section 03: The Farm-to-Export Journey (6 Steps)
+                </h2>
+                <button
+                  type="button"
+                  onclick="window.saveSection('journey')"
+                  class="px-3.5 py-1.5 rounded-lg bg-primary-container hover:bg-primary text-charcoal-dark text-xs uppercase font-semibold transition-colors"
+                >
+                  Save Journey
+                </button>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">Eyebrow</label>
+                  <input
+                    id="journey-eyebrow"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">Title</label>
+                  <input
+                    id="journey-title"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5 md:col-span-2">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">Subtitle</label>
+                  <textarea
+                    id="journey-subtitle"
+                    rows="2"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                  ></textarea>
+                </div>
+              </div>
+              <div
+                id="journey-steps-editor"
+                class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2 border-t border-white/[0.06]"
+              ></div>
+            </section>
+          </div>
+
+          <!-- ==================== TAB 3: FARM & PROCESSING (SECTIONS 4 & 5) ==================== -->
+          <div id="tab-farm" class="tab-panel space-y-8">
+            <div
+              class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 border-b border-white/[0.08] pb-5"
+            >
+              <div>
+                <span
+                  class="text-xs uppercase tracking-widest text-primary-container font-semibold"
+                >
+                  Sections 04 &amp; 05 • Farm &amp; Processing
+                </span>
+                <h1 class="font-headline text-2xl sm:text-4xl text-warm-ivory mt-1">
+                  Origin Farm &amp; Micro-Station Processing
+                </h1>
+              </div>
+              <span class="bg-surface-container px-2.5 py-1 rounded text-primary text-xs font-mono">
+                #our-farm • #processing-methods
+              </span>
+            </div>
+
+            <!-- Section 4: Farm -->
+            <section
+              class="bg-surface-container-low rounded-2xl border border-white/[0.08] p-6 sm:p-8 space-y-5"
+            >
+              <div class="flex items-center justify-between">
+                <h2
+                  class="font-headline text-xl sm:text-2xl text-on-surface flex items-center gap-3"
+                >
+                  <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+                  Section 04: Origin Farm &amp; Specifications
+                </h2>
+                <button
+                  type="button"
+                  onclick="window.saveSection('farm')"
+                  class="px-3.5 py-1.5 rounded-lg bg-primary-container hover:bg-primary text-charcoal-dark text-xs uppercase font-semibold"
+                >
+                  Save Farm
+                </button>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">Eyebrow</label>
+                  <input
+                    id="farm-eyebrow"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Section Title
+                  </label>
+                  <input
+                    id="farm-title"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5 md:col-span-2">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">Narrative</label>
+                  <textarea
+                    id="farm-description"
+                    rows="3"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                  ></textarea>
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Farm Location
+                  </label>
+                  <input
+                    id="farm-location"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Terroir &amp; Altitude
+                  </label>
+                  <input
+                    id="farm-terroir"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Botanical Varieties
+                  </label>
+                  <input
+                    id="farm-varieties"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Harvest Protocol
+                  </label>
+                  <input
+                    id="farm-harvest-protocol"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-primary font-medium"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Traceability Plate Text
+                  </label>
+                  <input
+                    id="farm-traceability"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    CTA Button Label
+                  </label>
+                  <input
+                    id="farm-cta"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5 md:col-span-2">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Farm Photo URL
+                  </label>
+                  <input
+                    id="farm-image"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-xs font-mono text-on-surface-variant"
+                    type="url"
+                  />
+                </div>
+              </div>
+            </section>
+
+            <!-- Section 5: Processing Methods -->
+            <section
+              class="bg-surface-container-low rounded-2xl border border-white/[0.08] p-6 sm:p-8 space-y-5"
+            >
+              <div class="flex items-center justify-between">
+                <h2
+                  class="font-headline text-xl sm:text-2xl text-on-surface flex items-center gap-3"
+                >
+                  <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+                  Section 05: Processing &amp; Methods (4 Cards)
+                </h2>
+                <button
+                  type="button"
+                  onclick="window.saveSection('processing')"
+                  class="px-3.5 py-1.5 rounded-lg bg-primary-container hover:bg-primary text-charcoal-dark text-xs uppercase font-semibold"
+                >
+                  Save Processing
+                </button>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">Eyebrow</label>
+                  <input
+                    id="processing-eyebrow"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">Title</label>
+                  <input
+                    id="processing-title"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5 md:col-span-2">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">Subtitle</label>
+                  <textarea
+                    id="processing-subtitle"
+                    rows="2"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                  ></textarea>
+                </div>
+              </div>
+              <div
+                id="processing-methods-editor"
+                class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2 border-t border-white/[0.06]"
+              ></div>
+            </section>
+          </div>
+
+          <!-- ==================== TAB 4: QUALITY & CUPPING DATA (SECTIONS 6 & 7) ==================== -->
+          <div id="tab-quality" class="tab-panel space-y-8">
+            <div
+              class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 border-b border-white/[0.08] pb-5"
+            >
+              <div>
+                <span
+                  class="text-xs uppercase tracking-widest text-primary-container font-semibold"
+                >
+                  Sections 06 &amp; 07 • Lab QC &amp; Sensory
+                </span>
+                <h1 class="font-headline text-2xl sm:text-4xl text-warm-ivory mt-1">
+                  Laboratory QC &amp; Sensory Cupping Protocol
+                </h1>
+              </div>
+              <span class="bg-surface-container px-2.5 py-1 rounded text-primary text-xs font-mono">
+                #quality-and-lab • #cupping
+              </span>
+            </div>
+
+            <!-- Section 6: Quality & Lab -->
+            <section
+              class="bg-surface-container-low rounded-2xl border border-white/[0.08] p-6 sm:p-8 space-y-5"
+            >
+              <div class="flex items-center justify-between">
+                <h2
+                  class="font-headline text-xl sm:text-2xl text-on-surface flex items-center gap-3"
+                >
+                  <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+                  Section 06: Lab Metrics &amp; Green Physical Sample Report
+                </h2>
+                <button
+                  type="button"
+                  onclick="window.saveSection('quality')"
+                  class="px-3.5 py-1.5 rounded-lg bg-primary-container hover:bg-primary text-charcoal-dark text-xs uppercase font-semibold"
+                >
+                  Save Quality
+                </button>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Section Title
+                  </label>
+                  <input
+                    id="quality-title"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Moisture Target (%)
+                  </label>
+                  <input
+                    id="quality-moisture"
+                    step="0.1"
+                    min="8"
+                    max="14"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm font-mono text-primary"
+                    type="number"
+                  />
+                </div>
+                <div class="space-y-1.5 md:col-span-2">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Section Description
+                  </label>
+                  <textarea
+                    id="quality-description"
+                    rows="2"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                  ></textarea>
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Water Activity (aW)
+                  </label>
+                  <input
+                    id="quality-aw"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm font-mono text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Screen Calibration
+                  </label>
+                  <input
+                    id="quality-screen"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Sample Reference ID
+                  </label>
+                  <input
+                    id="quality-sample-id"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm font-mono text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Origin &amp; Grade Target
+                  </label>
+                  <input
+                    id="quality-sample-origin"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Primary Defects (per 350g)
+                  </label>
+                  <input
+                    id="quality-primary-defects"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm font-mono text-primary"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Secondary Defects (per 350g)
+                  </label>
+                  <input
+                    id="quality-secondary-defects"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm font-mono text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Bulk Green Density
+                  </label>
+                  <input
+                    id="quality-density"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm font-mono text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Odor &amp; Visual Color
+                  </label>
+                  <input
+                    id="quality-odor"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5 md:col-span-2">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Lab Photo URL
+                  </label>
+                  <input
+                    id="quality-image"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-xs font-mono text-on-surface-variant"
+                    type="url"
+                  />
+                </div>
+              </div>
+            </section>
+
+            <!-- Section 7: Cupping -->
+            <section
+              class="bg-surface-container-low rounded-2xl border border-white/[0.08] p-6 sm:p-8 space-y-5"
+            >
+              <div class="flex items-center justify-between">
+                <h2
+                  class="font-headline text-xl sm:text-2xl text-on-surface flex items-center gap-3"
+                >
+                  <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+                  Section 07: Sensory Cupping &amp; 3 Evaluation Stages
+                </h2>
+                <button
+                  type="button"
+                  onclick="window.saveSection('cupping')"
+                  class="px-3.5 py-1.5 rounded-lg bg-primary-container hover:bg-primary text-charcoal-dark text-xs uppercase font-semibold"
+                >
+                  Save Cupping
+                </button>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">Eyebrow</label>
+                  <input
+                    id="cupping-eyebrow"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Section Title
+                  </label>
+                  <input
+                    id="cupping-title"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1.5 md:col-span-2">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Description
+                  </label>
+                  <textarea
+                    id="cupping-description"
+                    rows="2"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                  ></textarea>
+                </div>
+                <div class="space-y-1.5 md:col-span-2">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Integrity Notice Text
+                  </label>
+                  <textarea
+                    id="cupping-notice"
+                    rows="2"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                  ></textarea>
+                </div>
+                <div class="space-y-1.5 md:col-span-2">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Cupping Room Image URL
+                  </label>
+                  <input
+                    id="cupping-image"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-xs font-mono text-on-surface-variant"
+                    type="url"
+                  />
+                </div>
+              </div>
+              <div
+                id="cupping-stages-editor"
+                class="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2 border-t border-white/[0.06]"
+              ></div>
+            </section>
+          </div>
+
+          <!-- ==================== TAB 5: EXPORT LOTS & INVENTORY (SECTION 8) ==================== -->
+          <div id="tab-lots" class="tab-panel space-y-8">
+            <div
+              class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 border-b border-white/[0.08] pb-5"
+            >
+              <div>
+                <span
+                  class="text-xs uppercase tracking-widest text-primary-container font-semibold"
+                >
+                  Section 08 • B2B Green Coffee Catalogue
+                </span>
+                <h1 class="font-headline text-2xl sm:text-4xl text-warm-ivory mt-1">
+                  Export Lots &amp; Inventory Manager
+                </h1>
+              </div>
+              <button
+                id="open-new-lot-btn"
+                type="button"
+                class="inline-flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold uppercase tracking-wider bg-primary-container hover:bg-primary text-charcoal-dark transition-all"
+              >
+                <span class="material-symbols-outlined text-base">add</span>
+                <span>Add New Lot</span>
+              </button>
+            </div>
+
+            <!-- Section Header Text -->
+            <section
+              class="bg-surface-container-low rounded-2xl border border-white/[0.08] p-6 sm:p-8 space-y-4"
+            >
+              <div class="flex items-center justify-between">
+                <h2 class="font-headline text-xl text-on-surface">Catalogue Heading</h2>
+                <button
+                  type="button"
+                  onclick="window.saveSection('lotsSection')"
+                  class="px-3.5 py-1.5 rounded-lg bg-surface-container hover:bg-primary-container hover:text-charcoal-dark text-xs uppercase font-semibold text-primary"
+                >
+                  Save Heading
+                </button>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <input
+                  id="lots-eyebrow"
+                  placeholder="Eyebrow"
+                  class="bg-surface-container px-3.5 py-2.5 rounded-xl border border-white/[0.08] text-xs text-on-surface"
+                  type="text"
+                />
+                <input
+                  id="lots-title-lead"
+                  placeholder="Title Line 1"
+                  class="bg-surface-container px-3.5 py-2.5 rounded-xl border border-white/[0.08] text-xs text-on-surface"
+                  type="text"
+                />
+                <input
+                  id="lots-title-accent"
+                  placeholder="Title Line 2"
+                  class="bg-surface-container px-3.5 py-2.5 rounded-xl border border-white/[0.08] text-xs text-primary"
+                  type="text"
+                />
+                <textarea
+                  id="lots-description"
+                  rows="2"
+                  class="md:col-span-3 bg-surface-container px-3.5 py-2.5 rounded-xl border border-white/[0.08] text-xs text-on-surface"
+                ></textarea>
+              </div>
+            </section>
+
+            <!-- New / Edit Lot Form -->
+            <section
+              id="lot-form-card"
+              class="hidden bg-surface-container-low rounded-2xl border border-primary/30 p-6 sm:p-8 space-y-5 shadow-xl"
+            >
+              <div class="flex items-center justify-between">
+                <h2 id="lot-form-title" class="font-headline text-2xl text-primary">
+                  Create New Export Lot
+                </h2>
+                <button
+                  type="button"
+                  id="cancel-lot-form-btn"
+                  class="text-muted-gray hover:text-white"
+                >
+                  <span class="material-symbols-outlined">close</span>
+                </button>
+              </div>
+              <input id="lot-edit-id" type="hidden" />
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="space-y-1">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">Lot Name</label>
+                  <input
+                    id="lot-name"
+                    placeholder="e.g. Gedeb Halo Beriti G1 Washed"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Availability Status
+                  </label>
+                  <select
+                    id="lot-status"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                  >
+                    <option value="Sample Ready">Sample Ready</option>
+                    <option value="In Preparation">In Preparation</option>
+                    <option value="Limited Allocation">Limited Allocation</option>
+                    <option value="Contracted / Sold">Contracted / Sold</option>
+                  </select>
+                </div>
+                <div class="space-y-1">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Cultivar &amp; Elevation
+                  </label>
+                  <input
+                    id="lot-details"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Process Method
+                  </label>
+                  <input
+                    id="lot-process"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Harvest Year
+                  </label>
+                  <input
+                    id="lot-crop"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">Packaging</label>
+                  <input
+                    id="lot-packaging"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Physical Spec
+                  </label>
+                  <input
+                    id="lot-spec"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">Image URL</label>
+                  <input
+                    id="lot-image"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-xs font-mono text-on-surface"
+                    type="url"
+                  />
+                </div>
+              </div>
+              <div class="flex justify-end gap-3 pt-2">
+                <button
+                  type="button"
+                  id="cancel-lot-form-btn-2"
+                  class="px-4 py-2 rounded-lg text-xs uppercase bg-surface-container text-muted-gray hover:text-white"
+                >
+                  Cancel
+                </button>
+                <button
+                  type="button"
+                  id="save-lot-btn"
+                  class="px-5 py-2 rounded-lg text-xs uppercase font-semibold bg-primary-container hover:bg-primary text-charcoal-dark"
+                >
+                  Save Lot
+                </button>
+              </div>
+            </section>
+
+            <div id="admin-lots-list" class="space-y-4"></div>
+          </div>
+
+          <!-- ==================== TAB 6: JOURNAL & BUYER CTA (SECTIONS 10 & 11) ==================== -->
+          <div id="tab-journal" class="tab-panel space-y-8">
+            <div
+              class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 border-b border-white/[0.08] pb-5"
+            >
+              <div>
+                <span
+                  class="text-xs uppercase tracking-widest text-primary-container font-semibold"
+                >
+                  Sections 10 &amp; 11 • Editorial Journal &amp; Buyer CTA
+                </span>
+                <h1 class="font-headline text-2xl sm:text-4xl text-warm-ivory mt-1">
+                  Anis Bahar Journal &amp; Buyer Call-to-Action
+                </h1>
+              </div>
+              <span class="bg-surface-container px-2.5 py-1 rounded text-primary text-xs font-mono">
+                #journal • #request-quote
+              </span>
+            </div>
+
+            <!-- Section 10: Journal -->
+            <section
+              class="bg-surface-container-low rounded-2xl border border-white/[0.08] p-6 sm:p-8 space-y-5"
+            >
+              <div class="flex items-center justify-between">
+                <h2
+                  class="font-headline text-xl sm:text-2xl text-on-surface flex items-center gap-3"
+                >
+                  <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+                  Section 10: Journal Dispatches (3 Articles)
+                </h2>
+                <button
+                  type="button"
+                  onclick="window.saveSection('journal')"
+                  class="px-3.5 py-1.5 rounded-lg bg-primary-container hover:bg-primary text-charcoal-dark text-xs uppercase font-semibold"
+                >
+                  Save Journal
+                </button>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <input
+                  id="journal-eyebrow"
+                  placeholder="Eyebrow"
+                  class="bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                  type="text"
+                />
+                <input
+                  id="journal-title"
+                  placeholder="Title"
+                  class="bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                  type="text"
+                />
+                <input
+                  id="journal-subtitle"
+                  placeholder="Subtitle"
+                  class="md:col-span-2 bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                  type="text"
+                />
+              </div>
+              <div
+                id="journal-entries-editor"
+                class="space-y-4 pt-2 border-t border-white/[0.06]"
+              ></div>
+            </section>
+
+            <!-- Section 11: Buyer CTA -->
+            <section
+              class="bg-surface-container-low rounded-2xl border border-white/[0.08] p-6 sm:p-8 space-y-5"
+            >
+              <div class="flex items-center justify-between">
+                <h2
+                  class="font-headline text-xl sm:text-2xl text-on-surface flex items-center gap-3"
+                >
+                  <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+                  Section 11: Buyer Call-to-Action ("Let's talk coffee.")
+                </h2>
+                <button
+                  type="button"
+                  onclick="window.saveSection('cta')"
+                  class="px-3.5 py-1.5 rounded-lg bg-primary-container hover:bg-primary text-charcoal-dark text-xs uppercase font-semibold"
+                >
+                  Save CTA
+                </button>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="space-y-1">
+                  <label class="text-xs uppercase text-muted-gray">Eyebrow</label>
+                  <input
+                    id="cta-eyebrow"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1">
+                  <label class="text-xs uppercase text-muted-gray">Title</label>
+                  <input
+                    id="cta-title"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1 md:col-span-2">
+                  <label class="text-xs uppercase text-muted-gray">Description</label>
+                  <textarea
+                    id="cta-description"
+                    rows="2"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                  ></textarea>
+                </div>
+                <div class="space-y-1">
+                  <label class="text-xs uppercase text-muted-gray">Primary Button</label>
+                  <input
+                    id="cta-primary-btn"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1">
+                  <label class="text-xs uppercase text-muted-gray">Secondary Button</label>
+                  <input
+                    id="cta-secondary-btn"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1">
+                  <label class="text-xs uppercase text-muted-gray">Contact Button</label>
+                  <input
+                    id="cta-contact-btn"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1">
+                  <label class="text-xs uppercase text-muted-gray">
+                    Assurances (comma separated)
+                  </label>
+                  <input
+                    id="cta-assurances"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <!-- ==================== TAB 7: TRADE DESK & INQUIRIES (SECTION 9 & FOOTER) ==================== -->
+          <div id="tab-trade" class="tab-panel space-y-8">
+            <div
+              class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 border-b border-white/[0.08] pb-5"
+            >
+              <div>
+                <span
+                  class="text-xs uppercase tracking-widest text-primary-container font-semibold"
+                >
+                  Section 09 &amp; Footer • Global Trade &amp; Live Leads
+                </span>
+                <h1 class="font-headline text-2xl sm:text-4xl text-warm-ivory mt-1">
+                  Trade Desk, Logistics &amp; Live Buyer Inquiries
+                </h1>
+              </div>
+              <span class="bg-surface-container px-2.5 py-1 rounded text-primary text-xs font-mono">
+                #global-trade • #contact
+              </span>
+            </div>
+
+            <!-- Incoming Buyer Inquiries -->
+            <section
+              class="bg-surface-container-low rounded-2xl border border-white/[0.08] p-6 sm:p-8 space-y-5"
+            >
+              <div class="flex items-center justify-between">
+                <h2
+                  class="font-headline text-xl sm:text-2xl text-on-surface flex items-center gap-3"
+                >
+                  <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                  Incoming Quote &amp; Sample Requests
+                </h2>
+                <button
+                  type="button"
+                  id="refresh-inquiries-btn"
+                  class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container hover:bg-surface-container-high border border-white/[0.08] text-xs text-primary"
+                >
+                  <span class="material-symbols-outlined text-sm">refresh</span>
+                  <span>Refresh</span>
+                </button>
+              </div>
+              <div id="inquiries-list" class="space-y-3"></div>
+            </section>
+
+            <!-- Trade Office, Global Trade & Footer Settings -->
+            <section
+              class="bg-surface-container-low rounded-2xl border border-white/[0.08] p-6 sm:p-8 space-y-5"
+            >
+              <div class="flex items-center justify-between">
+                <h2
+                  class="font-headline text-xl sm:text-2xl text-on-surface flex items-center gap-3"
+                >
+                  <span class="w-2 h-2 rounded-full bg-primary-container"></span>
+                  Global Trade, Office &amp; Footer Info
+                </h2>
+                <button
+                  type="button"
+                  onclick="window.saveSection('trade')"
+                  class="px-3.5 py-1.5 rounded-lg bg-primary-container hover:bg-primary text-charcoal-dark text-xs uppercase font-semibold"
+                >
+                  Save Trade Desk
+                </button>
+              </div>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="space-y-1">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Trade Section Eyebrow
+                  </label>
+                  <input
+                    id="trade-eyebrow"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Trade Section Title
+                  </label>
+                  <input
+                    id="trade-title-lead"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1 md:col-span-2">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Trade Logistics Description
+                  </label>
+                  <textarea
+                    id="trade-description"
+                    rows="2"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                  ></textarea>
+                </div>
+                <div class="space-y-1 md:col-span-2">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Office Street Address
+                  </label>
+                  <input
+                    id="trade-address"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1 md:col-span-2">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Google Maps Link
+                  </label>
+                  <input
+                    id="trade-maps-url"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-xs font-mono text-primary"
+                    type="url"
+                  />
+                </div>
+                <div class="space-y-1">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Trade Inquiries Email
+                  </label>
+                  <input
+                    id="trade-email"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="email"
+                  />
+                </div>
+                <div class="space-y-1">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Direct Call / WhatsApp Desk
+                  </label>
+                  <input
+                    id="trade-whatsapp"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1 md:col-span-2">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Origins Strip (Footer)
+                  </label>
+                  <input
+                    id="trade-origins"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1 md:col-span-2">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Contract Terms Label
+                  </label>
+                  <input
+                    id="trade-terms"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">
+                    Footer Tagline
+                  </label>
+                  <input
+                    id="trade-footer-tagline"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm italic text-primary"
+                    type="text"
+                  />
+                </div>
+                <div class="space-y-1">
+                  <label class="text-xs uppercase tracking-wider text-muted-gray">Footer Bio</label>
+                  <input
+                    id="trade-footer-desc"
+                    class="w-full bg-surface-container px-4 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+                    type="text"
+                  />
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <!-- SIDEBAR CANVAS (Cols 9-12) -->
+        <div class="lg:col-span-4 space-y-6 lg:sticky lg:top-28">
+          <!-- LIVE STOREFRONT VIEWPORT -->
+          <div
+            class="bg-surface-container-low rounded-2xl border border-white/[0.08] p-6 space-y-5 shadow-xl"
+          >
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                <span class="text-xs uppercase tracking-wider font-semibold text-on-surface">
+                  Live Storefront Viewport
+                </span>
+              </div>
+              <span class="text-[11px] text-muted-gray font-mono">Synced</span>
+            </div>
+
+            <div
+              class="relative w-full aspect-[4/3] rounded-xl overflow-hidden border border-white/[0.1] shadow-2xl bg-charcoal-dark flex flex-col justify-between p-5 group"
+            >
+              <div
+                id="preview-bg"
+                class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105 opacity-35"
+              ></div>
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-[#131313] via-[#131313]/60 to-transparent"
+              ></div>
+              <div class="relative z-10 flex items-center justify-between">
+                <img alt="Anis Bahar" class="h-4 w-auto object-contain" src="logo.png" />
+                <div class="flex space-x-2 text-[9px] uppercase tracking-wider text-muted-gray">
+                  <span>Origin</span>
+                  <span>Lots</span>
+                  <span>Contact</span>
+                </div>
+              </div>
+              <div class="relative z-10 flex flex-col space-y-2 my-auto pt-2">
+                <span
+                  id="preview-eyebrow"
+                  class="text-[8px] uppercase tracking-widest text-primary-container font-medium truncate"
+                ></span>
+                <div
+                  id="preview-headline"
+                  class="font-headline text-lg sm:text-xl leading-tight text-warm-ivory"
+                ></div>
+                <p
+                  id="preview-narrative"
+                  class="text-[10px] text-on-surface-variant/80 line-clamp-2 leading-relaxed max-w-[240px]"
+                ></p>
+                <div class="flex gap-2 pt-1">
+                  <span
+                    id="preview-cta-1"
+                    class="px-2.5 py-0.5 rounded bg-primary-container text-charcoal-dark text-[8px] font-semibold tracking-wider uppercase"
+                  ></span>
+                  <span
+                    id="preview-cta-2"
+                    class="px-2.5 py-0.5 rounded bg-white/10 text-white text-[8px] tracking-wider uppercase"
+                  ></span>
+                </div>
+              </div>
+              <div
+                id="preview-badges-strip"
+                class="relative z-10 flex items-center gap-2 text-[8px] text-muted-gray uppercase pt-2 border-t border-white/[0.08] truncate"
+              ></div>
+            </div>
+
+            <div class="flex items-center justify-between pt-1">
+              <span class="text-xs text-muted-gray">All 11 landing sections live</span>
+              <a
+                class="text-xs text-primary hover:text-soft-sand font-medium flex items-center gap-1 transition-colors"
+                href="/"
+                target="_blank"
+              >
+                <span>Open Storefront</span>
+                <span class="material-symbols-outlined text-xs">open_in_new</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- ALL 11 LANDING PAGE SECTIONS JUMPER -->
+          <div
+            class="bg-surface-container-low rounded-2xl border border-white/[0.08] p-6 space-y-3"
+          >
+            <div class="flex items-center justify-between">
+              <h3 class="text-xs uppercase tracking-wider text-muted-gray font-semibold">
+                All Landing Page Sections
+              </h3>
+              <span class="text-xs text-primary">11 / 11 Live</span>
+            </div>
+            <div id="sidebar-jumper" class="space-y-1 text-xs">
+              <button
+                type="button"
+                data-tab="hero"
+                class="jumper-btn w-full flex items-center justify-between p-2 rounded-lg bg-surface-container text-primary font-medium border border-primary/20 text-left"
+              >
+                <span>
+                  <span class="font-mono text-muted-gray mr-2">01</span>
+                  Hero &amp; WebGL Motion
+                </span>
+                <span class="material-symbols-outlined text-sm">chevron_right</span>
+              </button>
+              <button
+                type="button"
+                data-tab="story"
+                class="jumper-btn w-full flex items-center justify-between p-2 rounded-lg hover:bg-surface-container text-on-surface-variant text-left"
+              >
+                <span>
+                  <span class="font-mono text-muted-gray mr-2">02</span>
+                  Company Intro &amp; 3 Pillars
+                </span>
+                <span class="material-symbols-outlined text-sm">chevron_right</span>
+              </button>
+              <button
+                type="button"
+                data-tab="story"
+                class="jumper-btn w-full flex items-center justify-between p-2 rounded-lg hover:bg-surface-container text-on-surface-variant text-left"
+              >
+                <span>
+                  <span class="font-mono text-muted-gray mr-2">03</span>
+                  Farm-to-Export Journey
+                </span>
+                <span class="material-symbols-outlined text-sm">chevron_right</span>
+              </button>
+              <button
+                type="button"
+                data-tab="farm"
+                class="jumper-btn w-full flex items-center justify-between p-2 rounded-lg hover:bg-surface-container text-on-surface-variant text-left"
+              >
+                <span>
+                  <span class="font-mono text-muted-gray mr-2">04</span>
+                  Origin Farm &amp; Specs
+                </span>
+                <span class="material-symbols-outlined text-sm">chevron_right</span>
+              </button>
+              <button
+                type="button"
+                data-tab="farm"
+                class="jumper-btn w-full flex items-center justify-between p-2 rounded-lg hover:bg-surface-container text-on-surface-variant text-left"
+              >
+                <span>
+                  <span class="font-mono text-muted-gray mr-2">05</span>
+                  Processing Methods
+                </span>
+                <span class="material-symbols-outlined text-sm">chevron_right</span>
+              </button>
+              <button
+                type="button"
+                data-tab="quality"
+                class="jumper-btn w-full flex items-center justify-between p-2 rounded-lg hover:bg-surface-container text-on-surface-variant text-left"
+              >
+                <span>
+                  <span class="font-mono text-muted-gray mr-2">06</span>
+                  Lab QC &amp; Sample Report
+                </span>
+                <span class="material-symbols-outlined text-sm">chevron_right</span>
+              </button>
+              <button
+                type="button"
+                data-tab="quality"
+                class="jumper-btn w-full flex items-center justify-between p-2 rounded-lg hover:bg-surface-container text-on-surface-variant text-left"
+              >
+                <span>
+                  <span class="font-mono text-muted-gray mr-2">07</span>
+                  Cupping &amp; Sensory
+                </span>
+                <span class="material-symbols-outlined text-sm">chevron_right</span>
+              </button>
+              <button
+                type="button"
+                data-tab="lots"
+                class="jumper-btn w-full flex items-center justify-between p-2 rounded-lg hover:bg-surface-container text-on-surface-variant text-left"
+              >
+                <span>
+                  <span class="font-mono text-muted-gray mr-2">08</span>
+                  Export Lots Catalogue
+                </span>
+                <span class="material-symbols-outlined text-sm">chevron_right</span>
+              </button>
+              <button
+                type="button"
+                data-tab="trade"
+                class="jumper-btn w-full flex items-center justify-between p-2 rounded-lg hover:bg-surface-container text-on-surface-variant text-left"
+              >
+                <span>
+                  <span class="font-mono text-muted-gray mr-2">09</span>
+                  Global Trade &amp; Logistics
+                </span>
+                <span class="material-symbols-outlined text-sm">chevron_right</span>
+              </button>
+              <button
+                type="button"
+                data-tab="journal"
+                class="jumper-btn w-full flex items-center justify-between p-2 rounded-lg hover:bg-surface-container text-on-surface-variant text-left"
+              >
+                <span>
+                  <span class="font-mono text-muted-gray mr-2">10</span>
+                  Editorial Journal
+                </span>
+                <span class="material-symbols-outlined text-sm">chevron_right</span>
+              </button>
+              <button
+                type="button"
+                data-tab="journal"
+                class="jumper-btn w-full flex items-center justify-between p-2 rounded-lg hover:bg-surface-container text-on-surface-variant text-left"
+              >
+                <span>
+                  <span class="font-mono text-muted-gray mr-2">11</span>
+                  Buyer CTA &amp; Footer
+                </span>
+                <span class="material-symbols-outlined text-sm">chevron_right</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer
+      class="mt-auto border-t border-white/[0.06] bg-[#111111] py-6 px-6 sm:px-8 text-xs text-muted-gray"
+    >
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center space-x-4">
+          <span>
+            Anis Bahar Specialty Coffee Exporters ©
+            <span id="cms-year">2027</span>
+          </span>
+          <span>•</span>
+          <span>Addis Ababa, Ethiopia</span>
+        </div>
+        <div class="flex items-center space-x-6">
+          <a class="hover:text-primary transition-colors" href="/">View Storefront</a>
+          <a class="hover:text-primary transition-colors" href="/api/content" target="_blank">
+            Live JSON API
+          </a>
+          <a class="hover:text-primary transition-colors" href="/api/health" target="_blank">
+            System Health
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- BADGE EDIT MODAL -->
+    <div
+      id="badge-modal"
+      class="hidden fixed inset-0 z-[80] bg-black/70 backdrop-blur-sm flex items-center justify-center p-4"
+    >
+      <div
+        class="bg-surface-container-low border border-white/[0.1] rounded-2xl max-w-md w-full p-6 space-y-5 shadow-2xl"
+      >
+        <div class="flex items-center justify-between">
+          <h3 id="badge-modal-title" class="font-headline text-xl text-warm-ivory">
+            Edit Provenance Badge
+          </h3>
+          <button type="button" id="close-badge-modal" class="text-muted-gray hover:text-white">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </div>
+        <input id="badge-edit-index" type="hidden" />
+        <div class="space-y-4">
+          <div class="space-y-1">
+            <label class="text-xs uppercase tracking-wider text-muted-gray">Label</label>
+            <input
+              id="badge-label"
+              class="w-full bg-surface-container px-3.5 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+              type="text"
+            />
+          </div>
+          <div class="space-y-1">
+            <label class="text-xs uppercase tracking-wider text-muted-gray">Title</label>
+            <input
+              id="badge-title"
+              class="w-full bg-surface-container px-3.5 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+              type="text"
+            />
+          </div>
+          <div class="space-y-1">
+            <label class="text-xs uppercase tracking-wider text-muted-gray">Subtitle</label>
+            <input
+              id="badge-subtitle"
+              class="w-full bg-surface-container px-3.5 py-2.5 rounded-xl border border-white/[0.08] text-sm text-on-surface"
+              type="text"
+            />
+          </div>
+          <div class="space-y-1">
+            <label class="text-xs uppercase tracking-wider text-muted-gray">Material Icon</label>
+            <input
+              id="badge-icon"
+              class="w-full bg-surface-container px-3.5 py-2.5 rounded-xl border border-white/[0.08] text-sm font-mono text-primary"
+              type="text"
+            />
+          </div>
+        </div>
+        <div class="flex justify-end gap-3 pt-2">
+          <button
+            type="button"
+            id="cancel-badge-modal"
+            class="px-4 py-2 rounded-lg text-xs uppercase bg-surface-container text-muted-gray hover:text-white"
+          >
+            Cancel
+          </button>
+          <button
+            type="button"
+            id="save-badge-modal"
+            class="px-5 py-2 rounded-lg text-xs uppercase font-semibold bg-primary-container hover:bg-primary text-charcoal-dark"
+          >
+            Save Badge
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script defer src="assets/js/admin.js"></script>
+  </body>
+</html>

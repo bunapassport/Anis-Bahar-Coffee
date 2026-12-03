@@ -1,0 +1,2356 @@
+<!doctype html>
+
+<html class="dark" lang="en" data-shell="storefront">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="web_standard" name="shell-type" />
+    <title>Anis Bahar | Ethiopian Specialty Coffee Export</title>
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <meta name="theme-color" content="#131313" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="favicon.png" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+  </head>
+  <body
+    data-shell="storefront"
+    class="bg-background font-body-md text-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"
+  >
+    <header
+      class="fixed top-0 left-0 right-0 z-50 bg-surface-container-low/95 backdrop-blur-md border-b border-surface-variant/60"
+    >
+      <div
+        class="h-20 max-w-7xl mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop flex items-center justify-between"
+      >
+        <div class="flex items-center gap-space-lg">
+          <a
+            class="flex items-center gap-3 transition-opacity hover:opacity-90"
+            data-path="our-story"
+            href="#hero-viewport"
+          >
+            <img
+              alt="Anis Bahar Coffee"
+              class="h-12 md:h-14 w-auto object-contain"
+              src="logo.png"
+            />
+          </a>
+        </div>
+        <nav id="desktop-nav" class="hidden md:flex items-center gap-space-xl">
+          <a
+            class="nav-link font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-primary pb-0.5 transition-colors"
+            data-nav-target="company-intro"
+            data-path="our-story"
+            href="#company-intro"
+          >
+            Our Story
+          </a>
+          <a
+            class="nav-link font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-primary pb-0.5 transition-colors"
+            data-nav-target="our-farm"
+            data-path="our-farm"
+            href="#our-farm"
+          >
+            Farm &amp; Processing
+          </a>
+          <a
+            class="nav-link font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-primary pb-0.5 transition-colors"
+            data-nav-target="quality-and-lab"
+            data-path="quality-and-lab"
+            href="#quality-and-lab"
+          >
+            Quality &amp; Cupping
+          </a>
+          <a
+            class="nav-link font-label-md text-label-md uppercase tracking-widest text-on-surface-variant hover:text-primary pb-0.5 transition-colors"
+            data-nav-target="export-lots"
+            data-path="export-lots"
+            href="#export-lots"
+          >
+            Export Lots
+          </a>
+        </nav>
+        <div class="flex items-center gap-3">
+          <button
+            type="button"
+            onclick="window.openInquiryModal('quote', 'General')"
+            class="hidden md:inline-flex items-center justify-center bg-[#B68B60] text-surface-container-lowest font-semibold px-6 py-2.5 font-label-md text-label-md uppercase tracking-wider transition-all duration-300 hover:bg-primary hover:shadow-lg shadow-sm"
+            data-path="request-quote"
+          >
+            <span class="flex items-center gap-space-xs">
+              Request Quote
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+            </span>
+          </button>
+          <button
+            id="mobile-menu-btn"
+            class="md:hidden p-2 text-on-surface-variant hover:text-primary transition-colors"
+            aria-label="Open menu"
+          >
+            <span class="material-symbols-outlined text-2xl">menu</span>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="w-full pt-20 bg-background min-h-screen">
+      <div class="flex flex-col w-full">
+        <!-- =========================================================================
+       1. CINEMATIC HERO SECTION
+       Full-bleed atmospheric highlands with Procedural WebGL Mist Shader & Embers
+       ========================================================================= -->
+        <section
+          id="hero-viewport"
+          class="relative w-full -mt-20 overflow-hidden bg-surface-container-lowest"
+        >
+          <!-- Background Image Scrim Container -->
+          <div
+            id="cms-hero-bg"
+            class="absolute inset-0 w-full h-full bg-cover bg-center opacity-45 scale-105 transition-transform duration-1000 ease-out"
+            data-alt="Cinematic wide-angle documentary photograph of Ethiopian coffee highlands at dawn. Misty mountain ridges, lush indigenous shade coffee trees, deep rich volcanic soil, and gentle golden sunrise breaking through heavy morning fog. Warm bronze tones, deep charcoal shadows, atmospheric depth."
+            style="
+              background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC2K1Y5E-PcQBa6QcsVwP9rmy-2dxvgHY0oc61NsRnjE9o6689m8Mv-c-gUCde7AKkrITvEJPyhxjrFYHqjetmmzBJ7ehiGUaPAcfC3_-XaKHxEZ2m8SkPIs3Nupc5VuFEFXaiYvU_qBH0I6pqpAtBxDMKPcjD-prFNeY44V0NMZl2yBvQ9jFldaKy8_JJrk_cQd0xHLmeDssjvRkiqLN3EIkd-UQk9cHOpHlDT-xVj');
+            "
+          ></div>
+          <!-- Live Moving Procedural Shader Animation: Mist, aroma particles & embers -->
+          <!-- STITCH_SHADER_START:ANIMATION_7 class="absolute inset-0 w-full h-full pointer-events-none opacity-60 mix-blend-screen" -->
+          <div
+            id="cms-shader-wrap"
+            class="absolute inset-0 w-full h-full pointer-events-none opacity-60 mix-blend-screen"
+            style="display: block"
+          >
+            <canvas
+              id="shader-canvas-ANIMATION_7"
+              style="display: block; width: 100%; height: 100%"
+            ></canvas>
+          </div>
+          <!-- STITCH_SHADER_END:ANIMATION_7 -->
+          <!-- Ambient Drifting Glow Orbs -->
+          <div
+            class="absolute -top-24 -left-24 w-96 h-96 rounded-full bg-primary/15 blur-3xl pointer-events-none animate-pulse-glow"
+          ></div>
+          <div
+            class="absolute top-1/2 right-10 w-80 h-80 rounded-full bg-[#B68B60]/10 blur-3xl pointer-events-none animate-float-slow"
+          ></div>
+          <!-- Editorial Scrim Layers -->
+          <div
+            class="absolute inset-0 bg-gradient-to-b from-surface-container-lowest/80 via-surface-container-lowest/40 to-surface-container-lowest pointer-events-none"
+          ></div>
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-surface-container-lowest via-transparent to-surface-container-lowest/60 pointer-events-none"
+          ></div>
+          <!-- Content Structure -->
+          <div
+            class="relative z-10 max-w-7xl mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop pt-28 sm:pt-36 md:pt-44 pb-12 md:pb-space-3xl flex flex-col justify-between min-h-[85vh] md:min-h-[942px]"
+          >
+            <!-- Top Eyebrow -->
+            <div class="flex items-center gap-space-sm animate-float-slow">
+              <span class="inline-block w-6 sm:w-8 h-[1px] bg-primary shrink-0"></span>
+              <span
+                id="cms-hero-eyebrow"
+                class="font-label-md text-[11px] sm:text-label-md uppercase tracking-[0.12em] sm:tracking-[0.2em] text-primary leading-relaxed"
+              >
+                Origin Direct • GUJI • YIRGACHEFE • SIDAMA • DJIMMA • KEFFA • TEPPI •
+              </span>
+            </div>
+            <!-- Center Headline Narrative -->
+            <div class="my-auto py-8 md:py-space-xl max-w-4xl space-y-space-md">
+              <p class="font-label-sm text-label-sm uppercase tracking-widest text-muted-gray">
+                Specialty Green Coffee Exporter
+              </p>
+              <h1
+                id="cms-hero-headline"
+                class="font-display text-display-mobile sm:text-5xl md:text-display text-warm-ivory leading-[1.04] drop-shadow-sm"
+              >
+                FROM ORIGIN,
+                <br class="hidden sm:inline" />
+                <span class="italic text-primary-fixed-dim font-headline-lg">WITH INTENTION.</span>
+              </h1>
+              <p
+                id="cms-hero-narrative"
+                class="font-body-md sm:font-body-lg text-body-md sm:text-body-lg text-secondary-fixed max-w-2xl pt-space-xs leading-relaxed font-light"
+              >
+                Rooted in Ethiopian coffee and guided by a commitment to quality, Anis Bahar Coffee
+                is building rigorous direct connections between coffee origin and the global
+                specialty market.
+              </p>
+              <!-- CTA Action Cluster -->
+              <div
+                class="pt-space-md sm:pt-space-lg flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 sm:gap-space-md"
+              >
+                <a
+                  id="cms-hero-cta-1"
+                  class="inline-flex items-center justify-center gap-space-sm bg-[#B68B60] text-surface-container-lowest font-semibold px-space-lg py-3.5 sm:py-4 font-label-md text-label-md uppercase tracking-wider hover:bg-primary transition-all shadow-md group"
+                  data-path="export-lots"
+                  href="#export-lots"
+                >
+                  <span>Explore Export Lots</span>
+                  <span
+                    class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1"
+                  >
+                    arrow_forward
+                  </span>
+                </a>
+                <a
+                  id="cms-hero-cta-2"
+                  class="inline-flex items-center justify-center gap-space-sm bg-surface-container-high/60 backdrop-blur-sm text-warm-ivory px-space-lg py-3.5 sm:py-4 font-label-md text-label-md uppercase tracking-wider hover:bg-surface-container-highest transition-colors"
+                  data-path="our-story"
+                  href="#company-intro"
+                >
+                  <span>Discover Our Story</span>
+                </a>
+              </div>
+            </div>
+            <!-- Hero Footer Status Bar -->
+            <div
+              id="cms-hero-badges"
+              class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 sm:gap-gutter pt-space-lg"
+            >
+              <div class="space-y-space-xs">
+                <span class="font-label-sm text-label-sm uppercase text-muted-gray block">
+                  Export Standard
+                </span>
+                <span class="font-title-md text-title-md text-warm-ivory">SCA Specialty Grade</span>
+              </div>
+              <div class="space-y-space-xs">
+                <span class="font-label-sm text-label-sm uppercase text-muted-gray block">
+                  Harvest Cycle
+                </span>
+                <span class="font-title-md text-title-md text-primary">
+                  2026 / 2027 Crop Available
+                </span>
+              </div>
+              <div class="space-y-space-xs">
+                <span class="font-label-sm text-label-sm uppercase text-muted-gray block">
+                  Packaging Protocol
+                </span>
+                <span class="font-title-md text-title-md text-warm-ivory">
+                  GrainPro • 60kg / 30kg Jute
+                </span>
+              </div>
+              <div class="flex items-center justify-start md:justify-end">
+                <a
+                  class="inline-flex items-center gap-space-xs font-label-sm text-label-sm uppercase text-muted-gray hover:text-primary transition-colors"
+                  href="#company-intro"
+                >
+                  <span>Scroll Journey</span>
+                  <span class="material-symbols-outlined text-[16px] animate-bounce">
+                    arrow_downward
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- =========================================================================
+       2. SECTION 2 — COMPANY INTRODUCTION
+       Warm Ivory background transition (#F4F0E9) for distinct editorial rhythm
+       ========================================================================= -->
+        <section
+          class="w-full bg-warm-ivory text-charcoal-dark py-space-3xl px-margin md:px-margin-tablet lg:px-margin-desktop transition-colors"
+          id="company-intro"
+        >
+          <div class="max-w-7xl mx-auto space-y-space-2xl">
+            <!-- Split Header -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-end">
+              <div class="lg:col-span-8 space-y-space-sm">
+                <span
+                  id="cms-company-eyebrow"
+                  class="font-label-sm text-label-sm uppercase tracking-widest text-[#B68B60] font-semibold"
+                >
+                  The Anis Bahar Proposition
+                </span>
+                <h2
+                  id="cms-company-headline"
+                  class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-charcoal-dark leading-tight"
+                >
+                  A company built around
+                  <br />
+                  <span class="italic font-display font-light">coffee origin and rigor.</span>
+                </h2>
+              </div>
+              <div class="lg:col-span-4">
+                <p
+                  id="cms-company-intro-text"
+                  class="font-body-md text-body-md text-on-secondary-fixed-variant leading-relaxed"
+                >
+                  An emerging Ethiopian coffee exporter rooted in primary agrarian stewardship. We
+                  pair origin cultivation with dedicated laboratory moisture analysis, rigorous
+                  physical screening, and certified SCA cupping standards.
+                </p>
+              </div>
+            </div>
+            <!-- 3 Pillars Cards Mosaic -->
+            <div id="cms-company-pillars" class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+              <!-- Pillar 1: Farm -->
+              <a
+                class="group flex flex-col bg-pure-white p-space-lg shadow-sm hover:shadow-xl transition-all duration-300"
+                data-path="our-farm"
+                href="#our-farm"
+              >
+                <div class="relative w-full h-64 overflow-hidden mb-space-md bg-surface-container">
+                  <img
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    data-alt="Close-up macro shot of healthy, red ripening Ethiopian heirloom coffee cherries on the branch shaded by canopy trees. Dew droplets, deep forest background, tactile agricultural texture, natural sunlight."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbdBptCFuv8XPxUQVZYKZ64fkkR5jmRru-Kw6HTGX8bMuMo4m8PbaKld4OTm8J0N98JUzLiwrPQex8z_vZDngpFi2hx1H88f4FrKrlT9EDwo79TJnsNIEGzdwupCv-uKuxB-6O_0VT55KieDfYhbUnqu4j3CnyDe3eqpwq-Y7DyHTb-KzgD8vd8tLJ-O9qtz9cfTEF161VGLTrYsIZHa7XBjsDKDErLjg1Tv8kKEUR"
+                  />
+                  <span
+                    class="absolute top-space-sm left-space-sm bg-charcoal-dark/90 text-warm-ivory px-2 py-1 font-label-sm text-label-sm uppercase"
+                  >
+                    01 / Provenance
+                  </span>
+                </div>
+                <h3
+                  class="font-headline-sm text-headline-sm text-charcoal-dark group-hover:text-primary-container transition-colors"
+                >
+                  OUR FARMERS
+                </h3>
+                <p
+                  class="font-body-sm text-body-sm text-on-secondary-fixed-variant mt-space-xs mb-space-md flex-1"
+                >
+                  Cultivation, terroir calibration, and direct connection to Ethiopian
+                  micro-climates. Developing traceable farm infrastructure from tree to harvest.
+                </p>
+                <div
+                  class="flex items-center gap-space-xs font-label-md text-label-md uppercase text-primary-container tracking-wider font-semibold"
+                >
+                  <span>Explore Farm Operations</span>
+                  <span
+                    class="material-symbols-outlined text-[16px] transition-transform group-hover:translate-x-1"
+                  >
+                    arrow_forward
+                  </span>
+                </div>
+              </a>
+              <!-- Pillar 2: Laboratory -->
+              <a
+                class="group flex flex-col bg-pure-white p-space-lg shadow-sm hover:shadow-xl transition-all duration-300"
+                data-path="quality-and-lab"
+                href="#quality-and-lab"
+              >
+                <div class="relative w-full h-64 overflow-hidden mb-space-md bg-surface-container">
+                  <img
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    data-alt="Technical laboratory evaluation setup in Addis Ababa. Digital moisture meter displaying 11.2 percent, green coffee screen grading sieves, brass density cup, and sorted defect trays on stainless steel surface."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWE9mgqY2-_DADfV4T22nxzlVnAWJaiaRyef54H3SngAqpocvpuuqkq1f2UghlCWCnvAO7HpnKpqfeGqKDPXs05FZBjHbj39zhZF6oLMX3-brB2CCjyzPjty_wqw6tL1C0-J4boVjLYSobERiRfJpQrofRwltyDXAm5c4TmO6ncHY4Ojrvd0MOQzIIQ8LVotDcx1fV5HSewt_rnT3BIfmLSEdPy6n6h8EaqYx5c1f7"
+                  />
+                  <span
+                    class="absolute top-space-sm left-space-sm bg-charcoal-dark/90 text-warm-ivory px-2 py-1 font-label-sm text-label-sm uppercase"
+                  >
+                    02 / Analysis
+                  </span>
+                </div>
+                <h3
+                  class="font-headline-sm text-headline-sm text-charcoal-dark group-hover:text-primary-container transition-colors"
+                >
+                  Our Laboratory
+                </h3>
+                <p
+                  class="font-body-sm text-body-sm text-on-secondary-fixed-variant mt-space-xs mb-space-md flex-1"
+                >
+                  Precision moisture metering (target 9.0% – 12.0%), green bean density calibration,
+                  screen-size distribution, and strict defect count per 350g sample.
+                </p>
+                <div
+                  class="flex items-center gap-space-xs font-label-md text-label-md uppercase text-primary-container tracking-wider font-semibold"
+                >
+                  <span>Inspect Lab Protocols</span>
+                  <span
+                    class="material-symbols-outlined text-[16px] transition-transform group-hover:translate-x-1"
+                  >
+                    arrow_forward
+                  </span>
+                </div>
+              </a>
+              <!-- Pillar 3: Cupping -->
+              <a
+                class="group flex flex-col bg-pure-white p-space-lg shadow-sm hover:shadow-xl transition-all duration-300"
+                data-path="cupping"
+                href="#cupping"
+              >
+                <div class="relative w-full h-64 overflow-hidden mb-space-md bg-surface-container">
+                  <img
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    data-alt="Specialty coffee cupping table. Ceramic white cupping bowls lined up with warm brewed coffee, professional silver cupping spoons resting on clean napkins, water glasses, and SCA scoring sheet with notes."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuApFkIqyCDDkezQtbNL8YRw16SEzWoN6V59R0PbDjdivZmZ4GNEfgH1K2fekrVvyK3VXLDO5igxL_F_Xii2MgOBmWByS1Kov0-eqkD3JS40gYaYUgWCe4zsFtK72eGspWQuKI0dwRmakrBxS0JmwdBZ_nOluX8fBjXUjVa8HQXH8x1c1HcUFVHK74c9Oj4C6_12x5t_IKtE90wao6MOky3NeTmlc8hTWBUxTkwaU4Rd"
+                  />
+                  <span
+                    class="absolute top-space-sm left-space-sm bg-charcoal-dark/90 text-warm-ivory px-2 py-1 font-label-sm text-label-sm uppercase"
+                  >
+                    03 / Sensory
+                  </span>
+                </div>
+                <h3
+                  class="font-headline-sm text-headline-sm text-charcoal-dark group-hover:text-primary-container transition-colors"
+                >
+                  Our Cupping
+                </h3>
+                <p
+                  class="font-body-sm text-body-sm text-on-secondary-fixed-variant mt-space-xs mb-space-md flex-1"
+                >
+                  Blind sensory scoring under SCA standards. From dry fragrance assessment to crust
+                  break and cooling sweetness, documenting repeatable cup profiles.
+                </p>
+                <div
+                  class="flex items-center gap-space-xs font-label-md text-label-md uppercase text-primary-container tracking-wider font-semibold"
+                >
+                  <span>View Cupping Profiles</span>
+                  <span
+                    class="material-symbols-outlined text-[16px] transition-transform group-hover:translate-x-1"
+                  >
+                    arrow_forward
+                  </span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </section>
+        <!-- =========================================================================
+       3. SECTION 3 — FARM-TO-EXPORT JOURNEY
+       Dark Charcoal background with an 6-stage milestone timeline
+       ========================================================================= -->
+        <section
+          id="journey"
+          class="w-full bg-surface-container-lowest text-on-surface py-space-3xl px-margin md:px-margin-tablet lg:px-margin-desktop"
+        >
+          <div class="max-w-7xl mx-auto space-y-space-2xl">
+            <!-- Section Title & Overview -->
+            <div class="max-w-2xl space-y-space-xs">
+              <span
+                id="cms-journey-eyebrow"
+                class="font-label-sm text-label-sm uppercase tracking-widest text-primary"
+              >
+                Full Traceability Pipeline
+              </span>
+              <h2
+                id="cms-journey-title"
+                class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-warm-ivory"
+              >
+                The Farm-to-Export Journey
+              </h2>
+              <p id="cms-journey-subtitle" class="font-body-md text-body-md text-muted-gray">
+                A continuous, documented chain of custody engineered to preserve volatile terroir
+                aromatics and deliver export-compliant consistency.
+              </p>
+            </div>
+            <!-- 6-Step Milestone Grid -->
+            <div
+              id="cms-journey-steps"
+              class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-gutter"
+            >
+              <!-- Step 1 -->
+              <div
+                class="flex flex-col bg-surface-container-low p-space-md space-y-space-sm hover:bg-surface-container transition-colors"
+              >
+                <div class="flex items-center justify-between text-primary">
+                  <span class="font-label-sm text-label-sm uppercase tracking-wider font-mono">
+                    01
+                  </span>
+                  <span class="material-symbols-outlined text-[20px]">psychiatry</span>
+                </div>
+                <div class="w-full h-1 bg-surface-variant relative">
+                  <div class="h-full bg-primary w-full"></div>
+                </div>
+                <h3 class="font-title-md text-title-md text-warm-ivory pt-space-xs">
+                  Origin &amp; Soil
+                </h3>
+                <p class="font-body-sm text-body-sm text-muted-gray">
+                  Indigenous forest shade management and volcanic mineral soil enrichment.
+                </p>
+              </div>
+              <!-- Step 2 -->
+              <div
+                class="flex flex-col bg-surface-container-low p-space-md space-y-space-sm hover:bg-surface-container transition-colors"
+              >
+                <div class="flex items-center justify-between text-primary">
+                  <span class="font-label-sm text-label-sm uppercase tracking-wider font-mono">
+                    02
+                  </span>
+                  <span class="material-symbols-outlined text-[20px]">nutrition</span>
+                </div>
+                <div class="w-full h-1 bg-surface-variant relative">
+                  <div class="h-full bg-primary w-full"></div>
+                </div>
+                <h3 class="font-title-md text-title-md text-warm-ivory pt-space-xs">
+                  Selective Harvest
+                </h3>
+                <p class="font-body-sm text-body-sm text-muted-gray">
+                  Hand-picked crimson cherries measured via Brix refractometer for optimal sugar
+                  maturity.
+                </p>
+              </div>
+              <!-- Step 3 -->
+              <div
+                class="flex flex-col bg-surface-container-low p-space-md space-y-space-sm hover:bg-surface-container transition-colors"
+              >
+                <div class="flex items-center justify-between text-primary">
+                  <span class="font-label-sm text-label-sm uppercase tracking-wider font-mono">
+                    03
+                  </span>
+                  <span class="material-symbols-outlined text-[20px]">water_drop</span>
+                </div>
+                <div class="w-full h-1 bg-surface-variant relative">
+                  <div class="h-full bg-primary w-full"></div>
+                </div>
+                <h3 class="font-title-md text-title-md text-warm-ivory pt-space-xs">
+                  Refined Processing
+                </h3>
+                <p class="font-body-sm text-body-sm text-muted-gray">
+                  Washed and natural lots dried evenly on raised African beds with constant hand
+                  rotation.
+                </p>
+              </div>
+              <!-- Step 4 -->
+              <div
+                class="flex flex-col bg-surface-container-low p-space-md space-y-space-sm hover:bg-surface-container transition-colors"
+              >
+                <div class="flex items-center justify-between text-primary">
+                  <span class="font-label-sm text-label-sm uppercase tracking-wider font-mono">
+                    04
+                  </span>
+                  <span class="material-symbols-outlined text-[20px]">science</span>
+                </div>
+                <div class="w-full h-1 bg-surface-variant relative">
+                  <div class="h-full bg-primary w-full"></div>
+                </div>
+                <h3 class="font-title-md text-title-md text-warm-ivory pt-space-xs">
+                  Lab QC &amp; Sizing
+                </h3>
+                <p class="font-body-sm text-body-sm text-muted-gray">
+                  Density, water activity (aW), moisture inspection (9.0% – 12.0%), and defect
+                  grading.
+                </p>
+              </div>
+              <!-- Step 5 -->
+              <div
+                class="flex flex-col bg-surface-container-low p-space-md space-y-space-sm hover:bg-surface-container transition-colors"
+              >
+                <div class="flex items-center justify-between text-primary">
+                  <span class="font-label-sm text-label-sm uppercase tracking-wider font-mono">
+                    05
+                  </span>
+                  <span class="material-symbols-outlined text-[20px]">coffee</span>
+                </div>
+                <div class="w-full h-1 bg-surface-variant relative">
+                  <div class="h-full bg-primary w-full"></div>
+                </div>
+                <h3 class="font-title-md text-title-md text-warm-ivory pt-space-xs">
+                  Sensory Cupping
+                </h3>
+                <p class="font-body-sm text-body-sm text-muted-gray">
+                  Multi-pass blind scoring in our Addis Ababa lab to establish clean cupping
+                  profiles.
+                </p>
+              </div>
+              <!-- Step 6 -->
+              <div
+                class="flex flex-col bg-surface-container-low p-space-md space-y-space-sm hover:bg-surface-container transition-colors"
+              >
+                <div class="flex items-center justify-between text-primary">
+                  <span class="font-label-sm text-label-sm uppercase tracking-wider font-mono">
+                    06
+                  </span>
+                  <span class="material-symbols-outlined text-[20px]">sailing</span>
+                </div>
+                <div class="w-full h-1 bg-surface-variant relative">
+                  <div class="h-full bg-primary w-full"></div>
+                </div>
+                <h3 class="font-title-md text-title-md text-warm-ivory pt-space-xs">
+                  Export Logistics
+                </h3>
+                <p class="font-body-sm text-body-sm text-muted-gray">
+                  GrainPro sealed liners, phytosanitary clearance, and coordinated transport via
+                  Port of Djibouti.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- =========================================================================
+       4. SECTION 4 — OUR FARMERS FEATURE ("WHERE OUR COFFEE BEGINS")
+       Split-screen editorial feature with explicit honest placeholders
+       ========================================================================= -->
+        <section
+          id="our-farm"
+          class="w-full bg-surface-container py-space-3xl px-margin md:px-margin-tablet lg:px-margin-desktop"
+        >
+          <div
+            class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center"
+          >
+            <!-- Visual Column -->
+            <div class="lg:col-span-6 relative">
+              <div
+                class="w-full h-72 sm:h-96 lg:h-[520px] overflow-hidden bg-surface-container-high"
+              >
+                <img
+                  id="cms-farm-image"
+                  class="w-full h-full object-cover"
+                  data-alt="Wide panoramic vista of Ethiopian coffee farm estate. Mountain terrace farming, ancient shade acacia trees, vibrant wild coffee vegetation, red clay road, and misty highland horizon under dramatic cloudy skies."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPMHqUg4neKbVXtMon_1AjOXVx-sUrs_NL2Ko7BOwGXqZ12F2NQ9pp8tcsaKX7Q13C3fhgcaillhtK9HFCHtvenxW7mOJmTubizG2wUsQ1FELSWr7YOr7JJEr83LVHuWd8hS90Tk1zD-0MwY6Phs4hVtgKfFpixaS8JzGKWqj5eWChArecnJgRT4nLjgF0fhTaQoQ28pOkW0lno9Q0D3wZNoDqUjpUMQV8i3xB9xVX"
+                />
+              </div>
+              <!-- Floated Provenance Plate -->
+              <div
+                class="hidden sm:block absolute -bottom-6 -right-6 bg-surface-container-lowest p-space-md max-w-xs shadow-xl"
+              >
+                <span
+                  class="font-label-sm text-label-sm text-primary uppercase block tracking-wider font-mono"
+                >
+                  Traceability Badge
+                </span>
+                <p
+                  id="cms-farm-traceability"
+                  class="font-body-sm text-body-sm text-on-surface mt-1"
+                >
+                  Origin Direct Estate • Southern / Western Ethiopian Highlands
+                </p>
+              </div>
+            </div>
+            <!-- Text / Spec Column -->
+            <div class="lg:col-span-6 space-y-space-md lg:pl-space-md">
+              <span
+                id="cms-farm-eyebrow"
+                class="font-label-sm text-label-sm uppercase tracking-widest text-primary"
+              >
+                Origin Provenance
+              </span>
+              <h2
+                id="cms-farm-title"
+                class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-warm-ivory leading-tight"
+              >
+                Where our coffee begins.
+              </h2>
+              <p
+                id="cms-farm-description"
+                class="font-body-md text-body-md text-muted-gray leading-relaxed"
+              >
+                The foundation of Anis Bahar Coffee is rooted directly in the fertile volcanic
+                microclimates of Ethiopia. We believe true specialty grade coffee cannot be brokered
+                from a distance—it requires primary presence at the farm, understanding seasonal
+                weather patterns, flowering cycles, and soil vitality.
+              </p>
+              <!-- Structured Specifications Matrix (Honest Placeholders per brief) -->
+              <div class="space-y-space-xs pt-space-sm">
+                <div
+                  class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 sm:gap-4 py-2.5 sm:py-space-xs bg-surface-container-low px-space-md"
+                >
+                  <span class="font-label-sm text-label-sm text-muted-gray uppercase shrink-0">
+                    Farm Location
+                  </span>
+                  <span
+                    id="cms-farm-location"
+                    class="font-body-md text-body-md text-warm-ivory sm:text-right"
+                  >
+                    Farm location — to be confirmed via registration
+                  </span>
+                </div>
+                <div
+                  class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 sm:gap-4 py-2.5 sm:py-space-xs bg-surface-container-low px-space-md"
+                >
+                  <span class="font-label-sm text-label-sm text-muted-gray uppercase shrink-0">
+                    Terroir &amp; Altitude
+                  </span>
+                  <span
+                    id="cms-farm-terroir"
+                    class="font-body-md text-body-md text-warm-ivory sm:text-right"
+                  >
+                    Altitude range 1,900 – 2,600 MASL — to be confirmed
+                  </span>
+                </div>
+                <div
+                  class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 sm:gap-4 py-2.5 sm:py-space-xs bg-surface-container-low px-space-md"
+                >
+                  <span class="font-label-sm text-label-sm text-muted-gray uppercase shrink-0">
+                    Botanical Varieties
+                  </span>
+                  <span
+                    id="cms-farm-varieties"
+                    class="font-body-md text-body-md text-warm-ivory sm:text-right"
+                  >
+                    Indigenous Ethiopian Heirloom - 74110 | 74112 — to be confirmed
+                  </span>
+                </div>
+                <div
+                  class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 sm:gap-4 py-2.5 sm:py-space-xs bg-surface-container-low px-space-md"
+                >
+                  <span class="font-label-sm text-label-sm text-muted-gray uppercase shrink-0">
+                    Harvest Protocol
+                  </span>
+                  <span
+                    id="cms-farm-harvest"
+                    class="font-body-md text-body-md text-primary sm:text-right"
+                  >
+                    100% Selective Hand-Picking
+                  </span>
+                </div>
+              </div>
+              <div class="pt-space-md">
+                <a
+                  class="inline-flex items-center gap-space-sm bg-[#B68B60] text-surface-container-lowest font-semibold px-space-lg py-3 font-label-md text-label-md uppercase tracking-wider hover:bg-primary transition-colors"
+                  data-path="our-farm"
+                  href="#processing-methods"
+                >
+                  <span>Explore OUR FARMERS Operations</span>
+                  <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- =========================================================================
+       5. SECTION 5 — PROCESSING & METHODS ("EVERY STEP SHAPES THE FINAL CUP")
+       ========================================================================= -->
+        <section
+          id="processing-methods"
+          class="w-full bg-surface-container-lowest py-space-3xl px-margin md:px-margin-tablet lg:px-margin-desktop"
+        >
+          <div class="max-w-7xl mx-auto space-y-space-2xl">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto space-y-space-xs">
+              <span
+                id="cms-processing-eyebrow"
+                class="font-label-sm text-label-sm uppercase tracking-widest text-primary"
+              >
+                Micro-Station Processing
+              </span>
+              <h2
+                id="cms-processing-title"
+                class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-warm-ivory"
+              >
+                Every step shapes the final cup.
+              </h2>
+              <p id="cms-processing-subtitle" class="font-body-md text-body-md text-muted-gray">
+                Processing is not simply an agricultural necessity—it is the deliberate stewardship
+                of sweetness, enzymatic clarity, and cup stability.
+              </p>
+            </div>
+            <!-- Processing Grid Cards -->
+            <div
+              id="cms-processing-methods"
+              class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter"
+            >
+              <!-- Method 1: Washed -->
+              <div
+                class="bg-surface-container-low p-space-lg flex flex-col justify-between space-y-space-md hover:bg-surface-container transition-colors"
+              >
+                <div class="space-y-space-sm">
+                  <span class="material-symbols-outlined text-primary text-3xl">waves</span>
+                  <h3 class="font-headline-sm text-headline-sm text-warm-ivory">
+                    Washed Preparation
+                  </h3>
+                  <p class="font-body-sm text-body-sm text-muted-gray">
+                    Clean depulping, controlled cold-water fermentation for 36–48 hours, followed by
+                    grade-separated washing channel grading for pristine citric clarity.
+                  </p>
+                </div>
+                <div
+                  class="pt-space-sm text-label-sm font-label-sm uppercase text-primary font-mono"
+                >
+                  <!-- Profile: Jasmine, Bergamot, Tea-like -->
+                </div>
+              </div>
+              <!-- Method 2: Natural -->
+              <div
+                class="bg-surface-container-low p-space-lg flex flex-col justify-between space-y-space-md hover:bg-surface-container transition-colors"
+              >
+                <div class="space-y-space-sm">
+                  <span class="material-symbols-outlined text-primary text-3xl">wb_sunny</span>
+                  <h3 class="font-headline-sm text-headline-sm text-warm-ivory">
+                    Natural Sundried
+                  </h3>
+                  <p class="font-body-sm text-body-sm text-muted-gray">
+                    Whole crimson cherries laid in thin single layers on elevated African bamboo
+                    beds. Raked continuously every 30 minutes for 18–24 days.
+                  </p>
+                </div>
+                <div
+                  class="pt-space-sm text-label-sm font-label-sm uppercase text-primary font-mono"
+                >
+                  <!-- Profile: Wild Berry, Peach, Honeyed Body -->
+                </div>
+              </div>
+              <!-- Method 3: Slow Drying -->
+              <div
+                class="bg-surface-container-low p-space-lg flex flex-col justify-between space-y-space-md hover:bg-surface-container transition-colors"
+              >
+                <div class="space-y-space-sm">
+                  <span class="material-symbols-outlined text-primary text-3xl">air</span>
+                  <h3 class="font-headline-sm text-headline-sm text-warm-ivory">Shade Resting</h3>
+                  <p class="font-body-sm text-body-sm text-muted-gray">
+                    During peak midday solar hours, beds are shrouded in UV netting to prevent
+                    cellular shock, ensuring uniform cellular moisture migration.
+                  </p>
+                </div>
+                <div
+                  class="pt-space-sm text-label-sm font-label-sm uppercase text-primary font-mono"
+                >
+                  <!-- Target: Linear aW Stabilization -->
+                </div>
+              </div>
+              <!-- Method 4: Curing & Storage -->
+              <div
+                class="bg-surface-container-low p-space-lg flex flex-col justify-between space-y-space-md hover:bg-surface-container transition-colors"
+              >
+                <div class="space-y-space-sm">
+                  <span class="material-symbols-outlined text-primary text-3xl">inventory_2</span>
+                  <h3 class="font-headline-sm text-headline-sm text-warm-ivory">
+                    Parchment Conditioning
+                  </h3>
+                  <p class="font-body-sm text-body-sm text-muted-gray">
+                    Conditioning in parchment for 60 to 90 days inside temperature-monitored dark
+                    storage before dry milling to preserve vitality.
+                  </p>
+                </div>
+                <div
+                  class="pt-space-sm text-label-sm font-label-sm uppercase text-primary font-mono"
+                >
+                  <!-- Standard: Moisture 10.5% ± 0.5% -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- =========================================================================
+       6. SECTION 6 — LABORATORY & QUALITY FEATURE ("QUALITY IS A PROCESS")
+       Technical, analytical aesthetic with physical report sample
+       ========================================================================= -->
+        <section
+          id="quality-and-lab"
+          class="w-full bg-surface-container py-space-3xl px-margin md:px-margin-tablet lg:px-margin-desktop"
+        >
+          <div class="max-w-7xl mx-auto space-y-space-2xl">
+            <!-- Headline & Analytical Intro -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-end">
+              <div class="lg:col-span-7 space-y-space-xs">
+                <span
+                  class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-mono"
+                >
+                  Technical Inspection
+                </span>
+                <h2
+                  id="cms-quality-title"
+                  class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-warm-ivory leading-tight"
+                >
+                  Quality is a process.
+                </h2>
+                <p id="cms-quality-desc" class="font-body-md text-body-md text-muted-gray max-w-xl">
+                  We do not rely on assumptions. Prior to green coffee packaging, every lot
+                  undergoes exhaustive physical laboratory analysis to evaluate density, moisture
+                  equilibrium, and grade defect tolerances.
+                </p>
+              </div>
+              <div class="lg:col-span-5 flex lg:justify-end">
+                <a
+                  class="inline-flex items-center gap-space-sm bg-surface-container-highest text-warm-ivory px-space-md py-3 font-label-md text-label-md uppercase tracking-wider hover:bg-primary-container hover:text-on-primary-container transition-colors"
+                  data-path="quality-and-lab"
+                  href="#cupping"
+                >
+                  <span>View QC Lab Standards</span>
+                  <span class="material-symbols-outlined text-[18px]">verified</span>
+                </a>
+              </div>
+            </div>
+            <!-- Technical Bento-Grid: Laboratory Data & Visual Report -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+              <!-- Left: Physical Lab Image & Specs -->
+              <div
+                class="lg:col-span-5 flex flex-col justify-between bg-surface-container-low p-space-lg space-y-space-lg"
+              >
+                <div class="space-y-space-sm">
+                  <span class="font-label-sm text-label-sm uppercase text-primary tracking-wider">
+                    Moisture &amp; Water Activity
+                  </span>
+                  <div class="flex items-baseline gap-space-xs">
+                    <span id="cms-quality-moisture" class="font-display text-4xl text-warm-ivory">
+                      10.8
+                    </span>
+                    <span class="font-label-md text-label-md text-muted-gray">
+                      % Moisture (Target: 9.0% – 12.0%)
+                    </span>
+                  </div>
+                  <p class="font-body-sm text-body-sm text-muted-gray">
+                    Controlled using certified dielectric moisture meters calibrated against ambient
+                    Ethiopian highland humidity.
+                  </p>
+                </div>
+                <div class="w-full h-48 bg-surface-container-high overflow-hidden">
+                  <img
+                    id="cms-quality-image"
+                    class="w-full h-full object-cover"
+                    data-alt="Macro close-up photograph of raw unroasted specialty green coffee beans on inspection tray under neutral 5000K lab lighting. Perfect screen sizing, zero secondary defects, jade blue-green hue."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCQ2qxnv60-JzUY4u-6RUMLb-vPJO1EzhmUGm3dSAz79ChPKq6czXHBceFH8hMQJz5CsWEvGD3eud4ZnSWzc9mxe9qsLgqdn3Q4yERcbMKim4GovdHdxa_dukUv9ZW7TvPhD5otst_0j5uMk7-Y9efDwFB4_6gj7xWmwCwCv3mXMouloPzSVqn_jAcHK-7_ZURJsxO1C-DQKm3bOrt8VLpTcjSEK51DFscYk-ACfsb"
+                  />
+                </div>
+                <div class="grid grid-cols-2 gap-space-sm pt-space-xs">
+                  <div class="bg-surface-container p-space-sm">
+                    <span class="font-label-sm text-label-sm text-muted-gray uppercase block">
+                      Screen Calibration
+                    </span>
+                    <span
+                      id="cms-quality-screen"
+                      class="font-title-md text-title-md text-warm-ivory"
+                    >
+                      14 / 15 / 16 Mesh
+                    </span>
+                  </div>
+                  <div class="bg-surface-container p-space-sm">
+                    <span class="font-label-sm text-label-sm text-muted-gray uppercase block">
+                      Water Activity (aW)
+                    </span>
+                    <span id="cms-quality-aw" class="font-title-md text-title-md text-warm-ivory">
+                      0.53 – 0.58 aW
+                    </span>
+                  </div>
+                </div>
+              </div>
+              <!-- Right: Technical Sample Physical Evaluation Sheet -->
+              <div
+                class="lg:col-span-7 bg-surface-container-lowest p-space-lg flex flex-col justify-between"
+              >
+                <div class="space-y-space-md">
+                  <div class="flex items-center justify-between">
+                    <div>
+                      <span
+                        class="font-label-sm text-label-sm uppercase tracking-wider text-primary font-mono"
+                      >
+                        Technical Inspection Sheet
+                      </span>
+                      <h3 class="font-headline-sm text-headline-sm text-warm-ivory">
+                        Green Physical Sample Report
+                      </h3>
+                    </div>
+                    <span
+                      class="bg-surface-container-high text-muted-gray px-3 py-1 font-label-sm text-label-sm uppercase font-mono"
+                    >
+                      <!-- [Illustrative Example — Pending Lab Verification] -->
+                    </span>
+                  </div>
+                  <!-- Table of physical data -->
+                  <div class="space-y-space-xs pt-space-sm">
+                    <div
+                      class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 py-2.5 sm:py-2 px-3 bg-surface-container-low"
+                    >
+                      <span class="font-body-sm text-body-sm text-muted-gray">
+                        Sample Reference ID
+                      </span>
+                      <span
+                        id="cms-quality-sample-id"
+                        class="font-body-sm text-body-sm text-warm-ivory font-mono"
+                      >
+                        AB-QC-2027-046
+                      </span>
+                    </div>
+                    <div
+                      class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 py-2.5 sm:py-2 px-3 bg-surface-container-low"
+                    >
+                      <span class="font-body-sm text-body-sm text-muted-gray">
+                        Origin &amp; Grade Target
+                      </span>
+                      <span
+                        id="cms-quality-sample-origin"
+                        class="font-body-sm text-body-sm text-warm-ivory"
+                      >
+                        Yirgacheffe Grade 1 Special Prep
+                      </span>
+                    </div>
+                    <div
+                      class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 py-2.5 sm:py-2 px-3 bg-surface-container-low"
+                    >
+                      <span class="font-body-sm text-body-sm text-muted-gray">
+                        Primary Defects (per 350g)
+                      </span>
+                      <span
+                        id="cms-quality-primary"
+                        class="font-body-sm text-body-sm text-primary font-mono"
+                      >
+                        0 Primary Defects
+                      </span>
+                    </div>
+                    <div
+                      class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 py-2.5 sm:py-2 px-3 bg-surface-container-low"
+                    >
+                      <span class="font-body-sm text-body-sm text-muted-gray">
+                        Secondary Defects (per 350g)
+                      </span>
+                      <span
+                        id="cms-quality-secondary"
+                        class="font-body-sm text-body-sm text-warm-ivory font-mono"
+                      >
+                        ≤ 3 Secondary Defects (Pass Grade 1)
+                      </span>
+                    </div>
+                    <div
+                      class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 py-2.5 sm:py-2 px-3 bg-surface-container-low"
+                    >
+                      <span class="font-body-sm text-body-sm text-muted-gray">
+                        Bulk Green Density
+                      </span>
+                      <span
+                        id="cms-quality-density"
+                        class="font-body-sm text-body-sm text-warm-ivory font-mono"
+                      >
+                        710 g/L (High Grown Density)
+                      </span>
+                    </div>
+                    <div
+                      class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 py-2.5 sm:py-2 px-3 bg-surface-container-low"
+                    >
+                      <span class="font-body-sm text-body-sm text-muted-gray">
+                        Odor &amp; Visual Color
+                      </span>
+                      <span id="cms-quality-odor" class="font-body-sm text-body-sm text-warm-ivory">
+                        Clean, fresh, characteristic jade-bluish
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <div class="pt-space-md flex items-center justify-between text-muted-gray">
+                  <span class="font-label-sm text-label-sm uppercase">
+                    Laboratory Desk • Addis Ababa HQ
+                  </span>
+                  <!-- <span class="font-label-sm text-label-sm uppercase text-primary font-mono">Protocol: ISO 4149 / SCA Standards</span> -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- =========================================================================
+       7. SECTION 7 — CUPPING & SENSORY EVALUATION ("DISCOVER THE CHARACTER OF EVERY CUP")
+       ========================================================================= -->
+        <section
+          id="cupping"
+          class="w-full bg-surface-container-lowest py-space-3xl px-margin md:px-margin-tablet lg:px-margin-desktop"
+        >
+          <div class="max-w-7xl mx-auto space-y-space-2xl">
+            <!-- Split Sensory Statement -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center">
+              <div class="lg:col-span-5 space-y-space-md">
+                <span
+                  id="cms-cupping-eyebrow"
+                  class="font-label-sm text-label-sm uppercase tracking-widest text-primary"
+                >
+                  Sensory Protocol
+                </span>
+                <h2
+                  id="cms-cupping-title"
+                  class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-warm-ivory leading-tight"
+                >
+                  Discover the character of every cup.
+                </h2>
+                <p
+                  id="cms-cupping-desc"
+                  class="font-body-md text-body-md text-muted-gray leading-relaxed"
+                >
+                  Following official SCA cupping protocols, our sensory panel evaluates dry aroma,
+                  crust break, acidity structure, flavor intensity, balance, and clean aftertaste.
+                </p>
+                <div class="p-space-md bg-surface-container-low space-y-space-xs">
+                  <div class="flex items-center gap-space-xs text-primary">
+                    <span class="material-symbols-outlined text-[18px]">info</span>
+                    <span
+                      class="font-label-sm text-label-sm uppercase tracking-wider font-semibold"
+                    >
+                      Integrity Notice
+                    </span>
+                  </div>
+                  <p id="cms-cupping-notice" class="font-body-sm text-body-sm text-muted-gray">
+                    Verified cupping notes and official lot scores will be published as harvest
+                    laboratory evaluations conclude. We do not publish arbitrary or unverified
+                    scores.
+                  </p>
+                </div>
+                <div class="pt-space-xs">
+                  <button
+                    type="button"
+                    onclick="window.openDocumentModal('sensory')"
+                    class="inline-flex items-center gap-space-sm bg-[#B68B60] text-surface-container-lowest font-semibold px-space-lg py-3 font-label-md text-label-md uppercase tracking-wider hover:bg-primary transition-colors"
+                    data-path="cupping"
+                  >
+                    <span>View Sensory Methodology</span>
+                    <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                  </button>
+                </div>
+              </div>
+              <!-- Right Side: Cupping Table Image and Sensory Workflow Steps -->
+              <div class="lg:col-span-7 space-y-space-md">
+                <div class="w-full h-56 sm:h-80 bg-surface-container overflow-hidden">
+                  <img
+                    id="cms-cupping-image"
+                    class="w-full h-full object-cover"
+                    data-alt="Editorial close-up of a Q-grader breaking the coffee crust on a cupping bowl with a silver spoon. Steam rising in an atmospheric, dimly lit coffee sensory laboratory. Neutral slate background, precision scales and timer in soft focus."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuA25ZAGjz-J0cLPir0Ida1rQ7qab546qDhFCIPWABk3107gbHOlqcqv_ey2jB4mOXn_Zvc6SgOjG2Ke7ZYE8WGoSinzD5uSfYt4h7AI6znyQ6FBq4k3vJHDlCrZYvC1df-nDFEKLfHotD2wN2rosW4rYsIh3SMlORXJxv0K5FPPqPbrNaQGA3Oj1pKd95uMxmqBr9NxPCGVI9rZmwwqj8X6rbeZTbXdiXeNHrxhu_7X"
+                  />
+                </div>
+                <!-- Step Progression Row -->
+                <div id="cms-cupping-stages" class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm">
+                  <div class="bg-surface-container-low p-space-sm space-y-1">
+                    <span class="font-label-sm text-label-sm text-primary font-mono">Stage 01</span>
+                    <h4 class="font-title-md text-body-md text-warm-ivory">Dry Fragrance</h4>
+                    <p class="font-body-sm text-body-sm text-muted-gray">
+                      Sample roasted 8–24 hours prior; ground 15 min before evaluation.
+                    </p>
+                  </div>
+                  <div class="bg-surface-container-low p-space-sm space-y-1">
+                    <span class="font-label-sm text-label-sm text-primary font-mono">Stage 02</span>
+                    <h4 class="font-title-md text-body-md text-warm-ivory">Crust Break</h4>
+                    <p class="font-body-sm text-body-sm text-muted-gray">
+                      93°C water infusion. 4-minute steep before breaking surface.
+                    </p>
+                  </div>
+                  <div class="bg-surface-container-low p-space-sm space-y-1">
+                    <span class="font-label-sm text-label-sm text-primary font-mono">Stage 03</span>
+                    <h4 class="font-title-md text-body-md text-warm-ivory">Aspiration</h4>
+                    <p class="font-body-sm text-body-sm text-muted-gray">
+                      Continuous sensory scoring as temperature drops to 70°C and 40°C.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- =========================================================================
+       8. SECTION 8 — FEATURED EXPORT COFFEE LOTS (B2B Green Coffee Catalogue)
+       NO retail consumer bags — Professional Green Coffee Lot Modules
+       ========================================================================= -->
+        <section
+          id="export-lots"
+          class="w-full bg-surface-container py-space-3xl px-margin md:px-margin-tablet lg:px-margin-desktop"
+        >
+          <div class="max-w-7xl mx-auto space-y-space-2xl">
+            <!-- Section Header with Filter Action -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+              <div class="space-y-space-xs max-w-xl">
+                <span
+                  id="cms-lots-eyebrow"
+                  class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-mono"
+                >
+                  Available Green Coffee Catalogue
+                </span>
+                <h2
+                  id="cms-lots-title"
+                  class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-warm-ivory"
+                >
+                  Ethiopian coffee.
+                  <br class="hidden sm:inline" />
+                  Ready for the world.
+                </h2>
+                <p id="cms-lots-desc" class="font-body-md text-body-md text-muted-gray">
+                  B2B specialty lots prepared for international green coffee importers, commercial
+                  roasting programs, and micro-roaster allocations.
+                </p>
+              </div>
+              <div>
+                <button
+                  type="button"
+                  onclick="window.openInquiryModal('quote', 'Full Allocation Inventory')"
+                  class="inline-flex items-center gap-space-xs text-primary hover:text-warm-ivory font-label-md text-label-md uppercase tracking-wider transition-colors pb-1"
+                  data-path="request-quote"
+                >
+                  <span>Request Full Allocation Sheet</span>
+                  <span class="material-symbols-outlined text-[16px]">east</span>
+                </button>
+              </div>
+            </div>
+            <!-- Lot Cards Grid (Dynamically hydrated from /api/content) -->
+            <div id="cms-lots-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+              <!-- LOT AB-01 -->
+              <div
+                class="bg-surface-container-low flex flex-col justify-between p-space-lg hover:bg-surface-container-high transition-all shadow-md group"
+              >
+                <div class="space-y-space-md">
+                  <!-- Lot Header Badge -->
+                  <div class="flex items-center justify-between pb-space-xs">
+                    <span class="font-label-sm text-label-sm uppercase text-primary font-mono">
+                      LOT REF: AB-01
+                    </span>
+                    <span
+                      class="bg-primary/10 text-primary px-2 py-0.5 font-label-sm text-label-sm uppercase"
+                    >
+                      Sample Ready
+                    </span>
+                  </div>
+                  <div class="w-full h-44 bg-surface-container overflow-hidden">
+                    <img
+                      class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      data-alt="Raw specialty green coffee lot AB-01 in natural jute bag with GrainPro ultra-hermetic liner. Clear moisture and lot tracking tag visible, camera angle showing high elevation blue-green color."
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQx4RLz_0Ep8zQqOM4rgMwGraoaZzmdpOmAlTrswtupgFzMKYAo5Ebs3MwCeHiGnVKdLPFYVjZByjN-vNrxl_OqqhjJpaNq1XDJOERIh-8AROEVOdzJVYYuBiNs_EWHzT1kPurSdAQnwoMjjRbwK_p1fBSpk8yDQEflGgjsh-RjMjn1Y7DBY9IfzAVkQ6GPP6Th3IQq4Z1uWwAEB9G4zruHRbpgjPIlJc74SIixq-0"
+                    />
+                  </div>
+                  <!-- Lot Specifications -->
+                  <div class="space-y-space-xs">
+                    <h3 class="font-headline-sm text-headline-sm text-warm-ivory">
+                      Yirgacheffe G1 Washed
+                    </h3>
+                    <p class="font-body-sm text-body-sm text-muted-gray">
+                      Heirloom Cultivar • 1,950 – 2,200 MASL
+                    </p>
+                  </div>
+                  <!-- Key Metric Rows -->
+                  <div class="space-y-1 text-sm pt-space-xs">
+                    <div class="flex justify-between py-1 text-body-sm text-muted-gray">
+                      <span>Process</span>
+                      <span class="text-warm-ivory font-medium">Fully Washed / Raised Beds</span>
+                    </div>
+                    <div class="flex justify-between py-1 text-body-sm text-muted-gray">
+                      <span>Harvest Year</span>
+                      <span class="text-warm-ivory font-mono">2026 / 2027 Crop</span>
+                    </div>
+                    <div class="flex justify-between py-1 text-body-sm text-muted-gray">
+                      <span>Packaging</span>
+                      <span class="text-warm-ivory">60kg / 30kg GrainPro + Jute</span>
+                    </div>
+                    <div class="flex justify-between py-1 text-body-sm text-muted-gray">
+                      <span>Physical Spec</span>
+                      <span class="text-primary font-mono">Moisture 10.9% | Screen 15+</span>
+                    </div>
+                  </div>
+                </div>
+                <!-- Card Actions -->
+                <div class="pt-space-md space-y-space-xs">
+                  <a
+                    class="w-full inline-flex justify-center items-center py-2.5 bg-[#B68B60] text-surface-container-lowest font-semibold font-label-md text-label-md uppercase tracking-wider hover:bg-primary transition-colors"
+                    data-path="request-quote"
+                    href="#"
+                  >
+                    <span>Request Sample / Quote</span>
+                  </a>
+                  <a
+                    class="w-full inline-flex justify-center items-center py-2 bg-surface-container text-muted-gray font-label-sm text-label-sm uppercase tracking-wider hover:text-warm-ivory transition-colors"
+                    data-path="export-lots"
+                    href="#"
+                  >
+                    <span class="material-symbols-outlined text-[16px] mr-1">download</span>
+                    Download Lot PDF
+                  </a>
+                </div>
+              </div>
+              <!-- LOT AB-02 -->
+              <div
+                class="bg-surface-container-low flex flex-col justify-between p-space-lg hover:bg-surface-container-high transition-all shadow-md group"
+              >
+                <div class="space-y-space-md">
+                  <!-- Lot Header Badge -->
+                  <div class="flex items-center justify-between pb-space-xs">
+                    <span class="font-label-sm text-label-sm uppercase text-primary font-mono">
+                      LOT REF: AB-02
+                    </span>
+                    <span
+                      class="bg-primary/10 text-primary px-2 py-0.5 font-label-sm text-label-sm uppercase"
+                    >
+                      Sample Ready
+                    </span>
+                  </div>
+                  <div class="w-full h-44 bg-surface-container overflow-hidden">
+                    <img
+                      class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      data-alt="Raw Ethiopian Guji natural green coffee lot displayed in laboratory grading tray. Screen size uniformity, zero black beans, perfect moisture preservation, warm studio lighting."
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuCG13OBteMceYP1e2WtDRyKWsypQ-2GKjPtpcIFB7Os7uUKydTVkD0HPVPLtYKCvqMvwIqDORLPjv49BSvT1Dw1UvAHPd5qoY7DVsKYWkfTN7n6di2X1v4L8epbsCi3FV0t3Vj1-oiCCQAujjpadn6NJqh22rrOxoktx44BDXatYx8Wn5ZCGb-LmOpSItupa6LbyErOaIINZ_LeH1N_zwhilVh7SysETqzgWvz52rrs"
+                    />
+                  </div>
+                  <!-- Lot Specifications -->
+                  <div class="space-y-space-xs">
+                    <h3 class="font-headline-sm text-headline-sm text-warm-ivory">
+                      Guji Hambela G1 Natural
+                    </h3>
+                    <p class="font-body-sm text-body-sm text-muted-gray">
+                      Indigenous Heirloom • 2,000 – 2,600 MASL
+                    </p>
+                  </div>
+                  <!-- Key Metric Rows -->
+                  <div class="space-y-1 text-sm pt-space-xs">
+                    <div class="flex justify-between py-1 text-body-sm text-muted-gray">
+                      <span>Process</span>
+                      <span class="text-warm-ivory font-medium">Slow Sundried Natural</span>
+                    </div>
+                    <div class="flex justify-between py-1 text-body-sm text-muted-gray">
+                      <span>Harvest Year</span>
+                      <span class="text-warm-ivory font-mono">2026 / 2027 Crop</span>
+                    </div>
+                    <div class="flex justify-between py-1 text-body-sm text-muted-gray">
+                      <span>Packaging</span>
+                      <span class="text-warm-ivory">60kg GrainPro Liner</span>
+                    </div>
+                    <div class="flex justify-between py-1 text-body-sm text-muted-gray">
+                      <span>Physical Spec</span>
+                      <span class="text-primary font-mono">Moisture 11.2% | Screen 15+</span>
+                    </div>
+                  </div>
+                </div>
+                <!-- Card Actions -->
+                <div class="pt-space-md space-y-space-xs">
+                  <a
+                    class="w-full inline-flex justify-center items-center py-2.5 bg-[#B68B60] text-surface-container-lowest font-semibold font-label-md text-label-md uppercase tracking-wider hover:bg-primary transition-colors"
+                    data-path="request-quote"
+                    href="#"
+                  >
+                    <span>Request Sample / Quote</span>
+                  </a>
+                  <a
+                    class="w-full inline-flex justify-center items-center py-2 bg-surface-container text-muted-gray font-label-sm text-label-sm uppercase tracking-wider hover:text-warm-ivory transition-colors"
+                    data-path="export-lots"
+                    href="#"
+                  >
+                    <span class="material-symbols-outlined text-[16px] mr-1">download</span>
+                    Download Lot PDF
+                  </a>
+                </div>
+              </div>
+              <!-- LOT AB-03 -->
+              <div
+                class="bg-surface-container-low flex flex-col justify-between p-space-lg hover:bg-surface-container-high transition-all shadow-md group"
+              >
+                <div class="space-y-space-md">
+                  <!-- Lot Header Badge -->
+                  <div class="flex items-center justify-between pb-space-xs">
+                    <span class="font-label-sm text-label-sm uppercase text-primary font-mono">
+                      LOT REF: AB-03
+                    </span>
+                    <span
+                      class="bg-surface-variant text-muted-gray px-2 py-0.5 font-label-sm text-label-sm uppercase"
+                    >
+                      In Preparation
+                    </span>
+                  </div>
+                  <div class="w-full h-44 bg-surface-container overflow-hidden">
+                    <img
+                      class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      data-alt="Commercial export green coffee lot Sidama Grade 2 prepared in warehouse pallets. Clean stencil markings on export jute bags with ICO origin codes and lot tracking numerals."
+                      src="https://lh3.googleusercontent.com/aida-public/AB6AXuDj-lumlxlC08mzn_HLClLvyWpmqXgDBQ8EYIcledoJ0jc49XgP60gQnyRW7n2x7KMU6RvV3t8ol-55HD9-J_JKFQ6N-K63L539-IPtof7ofcWmCJ38ovKqHI3J6qbvQ4tUd5IRJKlI5rZctiiOaAkq3YO3WRQ9YAdUxcAORybLazQNrBINA28kXt6LLkl65X8TlztyAoVuqiBb1kh4iOtk8_vySm8wPRpkfomLM-ht"
+                    />
+                  </div>
+                  <!-- Lot Specifications -->
+                  <div class="space-y-space-xs">
+                    <h3 class="font-headline-sm text-headline-sm text-warm-ivory">
+                      Sidama Bensa G2 Washed
+                    </h3>
+                    <p class="font-body-sm text-body-sm text-muted-gray">
+                      Mixed Heirloom • 1,900 – 2,100 MASL
+                    </p>
+                  </div>
+                  <!-- Key Metric Rows -->
+                  <div class="space-y-1 text-sm pt-space-xs">
+                    <div class="flex justify-between py-1 text-body-sm text-muted-gray">
+                      <span>Process</span>
+                      <span class="text-warm-ivory font-medium">Fully Washed / Double Ferment</span>
+                    </div>
+                    <div class="flex justify-between py-1 text-body-sm text-muted-gray">
+                      <span>Harvest Year</span>
+                      <span class="text-warm-ivory font-mono">2026 / 2027 Crop</span>
+                    </div>
+                    <div class="flex justify-between py-1 text-body-sm text-muted-gray">
+                      <span>Packaging</span>
+                      <span class="text-warm-ivory">60kg Standard Jute / GrainPro</span>
+                    </div>
+                    <div class="flex justify-between py-1 text-body-sm text-muted-gray">
+                      <span>Physical Spec</span>
+                      <span class="text-primary font-mono">Moisture 11.0% | Grade 2 Spec</span>
+                    </div>
+                  </div>
+                </div>
+                <!-- Card Actions -->
+                <div class="pt-space-md space-y-space-xs">
+                  <a
+                    class="w-full inline-flex justify-center items-center py-2.5 bg-[#B68B60] text-surface-container-lowest font-semibold font-label-md text-label-md uppercase tracking-wider hover:bg-primary transition-colors"
+                    data-path="request-quote"
+                    href="#"
+                  >
+                    <span>Request Sample / Quote</span>
+                  </a>
+                  <a
+                    class="w-full inline-flex justify-center items-center py-2 bg-surface-container text-muted-gray font-label-sm text-label-sm uppercase tracking-wider hover:text-warm-ivory transition-colors"
+                    data-path="export-lots"
+                    href="#"
+                  >
+                    <span class="material-symbols-outlined text-[16px] mr-1">download</span>
+                    Download Lot PDF
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- =========================================================================
+       9. SECTION 9 — GLOBAL TRADE & LOGISTICS ("FROM ETHIOPIAN ORIGIN TO GLOBAL DESTINATIONS")
+       Sophisticated trade hub graphic and strict trade compliance notes
+       ========================================================================= -->
+        <section
+          id="global-trade"
+          class="w-full bg-surface-container-lowest py-space-3xl px-margin md:px-margin-tablet lg:px-margin-desktop"
+        >
+          <div class="max-w-7xl mx-auto space-y-space-2xl">
+            <!-- Headline & Trade Scope -->
+            <div class="max-w-3xl space-y-space-xs">
+              <span
+                id="cms-trade-eyebrow"
+                class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-mono"
+              >
+                Trade Desk • Global Ambition
+              </span>
+              <h2
+                id="cms-trade-title"
+                class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-warm-ivory"
+              >
+                From Ethiopian origin
+                <br class="hidden sm:inline" />
+                to global destinations.
+              </h2>
+              <p
+                id="cms-trade-desc"
+                class="font-body-md text-body-md text-muted-gray leading-relaxed"
+              >
+                Structured export logistics designed for international green coffee importers,
+                roaster co-ops, and boutique specialty sourcing networks. Coordinated from Addis
+                Ababa through the direct Port of Djibouti maritime corridor.
+              </p>
+            </div>
+            <!-- Trade Hub Visual Data Block -->
+            <div
+              class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-desktop items-center bg-surface-container-low p-space-lg lg:p-space-xl"
+            >
+              <!-- Abstract Logistics Route Diagram (Inline SVG) -->
+              <div class="lg:col-span-6 flex flex-col justify-center space-y-space-md">
+                <span class="font-label-sm text-label-sm uppercase text-muted-gray tracking-wider">
+                  Logistics Flow Topology
+                </span>
+                <div class="w-full bg-surface-container p-3 sm:p-space-md">
+                  <svg
+                    class="w-full h-auto max-h-52 text-primary"
+                    fill="none"
+                    viewBox="0 0 650 200"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <!-- Route Dashed Lines -->
+                    <path
+                      d="M50 150 C 150 150, 180 80, 260 80"
+                      opacity="0.8"
+                      stroke="currentColor"
+                      stroke-dasharray="4 4"
+                      stroke-width="1.5"
+                    ></path>
+                    <path
+                      d="M260 80 C 340 80, 380 40, 450 40"
+                      opacity="0.8"
+                      stroke="currentColor"
+                      stroke-dasharray="4 4"
+                      stroke-width="1.5"
+                    ></path>
+                    <path
+                      d="M260 80 C 340 80, 380 120, 450 120"
+                      opacity="0.8"
+                      stroke="currentColor"
+                      stroke-dasharray="4 4"
+                      stroke-width="1.5"
+                    ></path>
+                    <path
+                      d="M260 80 C 340 80, 380 170, 450 170"
+                      opacity="0.8"
+                      stroke="currentColor"
+                      stroke-dasharray="4 4"
+                      stroke-width="1.5"
+                    ></path>
+                    <!-- Hub 1: Origin Farm -->
+                    <circle cx="50" cy="150" fill="currentColor" r="5"></circle>
+                    <text
+                      fill="#e4e2e1"
+                      font-family="sans-serif"
+                      font-size="10"
+                      text-anchor="middle"
+                      x="50"
+                      y="175"
+                    >
+                      FARM / MILL
+                    </text>
+                    <!-- Hub 2: Addis & Djibouti -->
+                    <circle cx="260" cy="80" fill="#eebd8f" r="6"></circle>
+                    <circle
+                      cx="260"
+                      cy="80"
+                      opacity="0.5"
+                      r="10"
+                      stroke="#eebd8f"
+                      stroke-width="1"
+                    ></circle>
+                    <text
+                      fill="#eebd8f"
+                      font-family="sans-serif"
+                      font-size="11"
+                      font-weight="bold"
+                      text-anchor="middle"
+                      x="260"
+                      y="60"
+                    >
+                      ADDIS ABABA / DJIBOUTI
+                    </text>
+                    <!-- Destination Endpoints -->
+                    <circle cx="450" cy="40" fill="currentColor" r="4"></circle>
+                    <text fill="#8B8883" font-family="sans-serif" font-size="10" x="460" y="44">
+                      ASIA •
+                    </text>
+                    <circle cx="450" cy="120" fill="currentColor" r="4"></circle>
+                    <text fill="#8B8883" font-family="sans-serif" font-size="10" x="460" y="124">
+                      EUROPE •
+                    </text>
+                    <circle cx="450" cy="170" fill="currentColor" r="4"></circle>
+                    <text fill="#8B8883" font-family="sans-serif" font-size="10" x="460" y="174">
+                      MIDDLE EAST •
+                    </text>
+                  </svg>
+                </div>
+                <p class="font-body-sm text-body-sm text-muted-gray italic">
+                  *Route graphic demonstrates intended global distribution reach and standard
+                  maritime shipment corridors.
+                </p>
+              </div>
+              <!-- Right Side: Export Documentation Matrix -->
+              <div class="lg:col-span-6 space-y-space-md">
+                <div class="space-y-space-xs">
+                  <h3 class="font-headline-sm text-headline-sm text-warm-ivory">
+                    Export Compliance &amp; Documentation
+                  </h3>
+                  <p class="font-body-sm text-body-sm text-muted-gray">
+                    Every contracted lot is delivered with complete legal and physical compliance
+                    dossiers.
+                  </p>
+                </div>
+                <div class="space-y-space-xs">
+                  <div class="p-space-sm bg-surface-container flex items-start gap-space-sm">
+                    <span class="material-symbols-outlined text-primary text-[20px] mt-0.5">
+                      verified_user
+                    </span>
+                    <div>
+                      <span class="font-title-md text-body-md text-warm-ivory block">
+                        Phytosanitary &amp; Origin Certificates
+                      </span>
+                      <span class="font-body-sm text-body-sm text-muted-gray">
+                        Certified by the Ethiopian Ministry of Agriculture &amp; Coffee &amp; Tea
+                        Authority.
+                      </span>
+                    </div>
+                  </div>
+                  <div class="p-space-sm bg-surface-container flex items-start gap-space-sm">
+                    <span class="material-symbols-outlined text-primary text-[20px] mt-0.5">
+                      inventory
+                    </span>
+                    <div>
+                      <span class="font-title-md text-body-md text-warm-ivory block">
+                        Hermetic Packaging Integrity
+                      </span>
+                      <span class="font-body-sm text-body-sm text-muted-gray">
+                        Heavy-duty GrainPro multi-layer liner sealed inside food-grade export jute.
+                      </span>
+                    </div>
+                  </div>
+                  <div class="p-space-sm bg-surface-container flex items-start gap-space-sm">
+                    <span class="material-symbols-outlined text-primary text-[20px] mt-0.5">
+                      description
+                    </span>
+                    <div>
+                      <span
+                        id="cms-trade-terms"
+                        class="font-title-md text-body-md text-warm-ivory block"
+                      >
+                        FOB Djibouti &amp; LC.TT.CIF Contract Terms
+                      </span>
+                      <span class="font-body-sm text-body-sm text-muted-gray">
+                        Incoterms 2020 compliant shipping options tailored to commercial importer
+                        preferences.
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <div class="pt-space-xs">
+                  <button
+                    type="button"
+                    onclick="window.openDocumentModal('trade-terms')"
+                    class="inline-flex items-center gap-space-xs text-primary font-label-md text-label-md uppercase tracking-wider hover:text-warm-ivory transition-colors"
+                    data-path="global-trade"
+                  >
+                    <span>View Full Shipping &amp; Trade Terms</span>
+                    <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- =========================================================================
+       10. SECTION 10 — EDITORIAL JOURNAL PREVIEW
+       Documentary narratives from origin, harvest, and sensory analysis
+       ========================================================================= -->
+        <section
+          id="journal"
+          class="w-full bg-surface-container py-space-3xl px-margin md:px-margin-tablet lg:px-margin-desktop"
+        >
+          <div class="max-w-7xl mx-auto space-y-space-2xl">
+            <!-- Section Header -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+              <div class="space-y-space-xs max-w-xl">
+                <span
+                  id="cms-journal-eyebrow"
+                  class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-mono"
+                >
+                  Dispatches From Origin
+                </span>
+                <h2
+                  id="cms-journal-title"
+                  class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-warm-ivory"
+                >
+                  The Anis Bahar Journal.
+                </h2>
+                <p id="cms-journal-subtitle" class="font-body-md text-body-md text-muted-gray">
+                  Field notes on harvest cycles, post-harvest drying science, and origin logistics.
+                </p>
+              </div>
+              <div>
+                <button
+                  type="button"
+                  onclick="window.openDocumentModal('journal-all')"
+                  class="inline-flex items-center gap-space-xs text-primary hover:text-warm-ivory font-label-md text-label-md uppercase tracking-wider transition-colors pb-1"
+                  data-path="journal"
+                >
+                  <span>Read All Journal Entries</span>
+                  <span class="material-symbols-outlined text-[16px]">east</span>
+                </button>
+              </div>
+            </div>
+            <!-- Journal Cards Mosaic -->
+            <div id="cms-journal-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+              <!-- Story 1 -->
+              <a
+                class="group flex flex-col bg-surface-container-low p-space-md hover:bg-surface-container-high transition-colors"
+                data-path="journal"
+                href="#journal"
+                onclick="
+                  window.openDocumentModal('journal-1');
+                  return false;
+                "
+              >
+                <div class="w-full h-56 bg-surface-container overflow-hidden mb-space-md">
+                  <img
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    data-alt="Editorial portrait of Ethiopian coffee harvest pickers moving through tall shade-grown coffee canopy at sunrise. Baskets filled with cherry, vibrant green foliage, gentle mist, cinematic documentary styling."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcUFMr_EbOHxMI6OO90GLEOj2cg0za-XimjMrsD8rofiyw_gzjcWfNAwwGdcT1yON6Ygv2TPsmzp5YHDybbbrnvqBXQ4QCCTXC8Cby4yNC3HjCU8VZkcLUCm4B7y2diqKzgvRLACjesSGtJ8ZBxl3znmAcze_x-A023i5PcFmZqQ2abxFBryBB3K029WAr1x6gtEGn06CO6br_XUdMxT26mXRnpTRcZCV1m_VEn_M0"
+                  />
+                </div>
+                <span class="font-label-sm text-label-sm text-primary uppercase font-mono mb-1">
+                  Origin Narrative • Field Note
+                </span>
+                <h3
+                  class="font-headline-sm text-headline-sm text-warm-ivory group-hover:text-primary transition-colors"
+                >
+                  The Rhythm of Ethiopian Harvest
+                </h3>
+                <p class="font-body-sm text-body-sm text-muted-gray mt-space-xs flex-1">
+                  Understanding the correlation between high elevation night temperatures and slow
+                  sugar development in highland cherries.
+                </p>
+                <div
+                  class="pt-space-md text-label-sm font-label-sm uppercase text-muted-gray group-hover:text-warm-ivory transition-colors"
+                >
+                  Read Dispatch →
+                </div>
+              </a>
+              <!-- Story 2 -->
+              <a
+                class="group flex flex-col bg-surface-container-low p-space-md hover:bg-surface-container-high transition-colors"
+                data-path="journal"
+                href="#journal"
+                onclick="
+                  window.openDocumentModal('journal-2');
+                  return false;
+                "
+              >
+                <div class="w-full h-56 bg-surface-container overflow-hidden mb-space-md">
+                  <img
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    data-alt="Coffee laboratory bench in Addis Ababa with digital water activity meter, green beans in glass petri dishes, and calibration data notebooks in natural light."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBH4t8Tr6A0SX3ne9PW3kBwyglzyc8vW608NxhGh94dNWMkDw58HsJBc3q5kyeoPS9FwOFl8KtGDNKso8m4cK10uvmqwixcwJCLXLo_JLb_CYEoDb3p9NQecyfb3XAHNJkcrjbaSMHUdB8tqcoegSttbGG_dy1gx4ZgNXkkjTbpQbw55DftdXaJQrRMsVzK6yxonjCf1jOBaewOafHjqECOKgcr-TrWEfulTAN1eQdk"
+                  />
+                </div>
+                <span class="font-label-sm text-label-sm text-primary uppercase font-mono mb-1">
+                  Sensory &amp; QC • Laboratory
+                </span>
+                <h3
+                  class="font-headline-sm text-headline-sm text-warm-ivory group-hover:text-primary transition-colors"
+                >
+                  Inside the Cupping Room: Moisture and Density
+                </h3>
+                <p class="font-body-sm text-body-sm text-muted-gray mt-space-xs flex-1">
+                  Why linear drying curves and water activity equilibrium below 0.60 aW are
+                  paramount for preventing green fading across oceanic transit.
+                </p>
+                <div
+                  class="pt-space-md text-label-sm font-label-sm uppercase text-muted-gray group-hover:text-warm-ivory transition-colors"
+                >
+                  Read Dispatch →
+                </div>
+              </a>
+              <!-- Story 3 -->
+              <a
+                class="group flex flex-col bg-surface-container-low p-space-md hover:bg-surface-container-high transition-colors"
+                data-path="journal"
+                href="#journal"
+                onclick="
+                  window.openDocumentModal('journal-3');
+                  return false;
+                "
+              >
+                <div class="w-full h-56 bg-surface-container overflow-hidden mb-space-md">
+                  <img
+                    class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                    data-alt="Dry mill sorting tables in Ethiopia. Skilled workers hand-sorting green coffee beans on conveyor surfaces under bright inspection lamps, removing chipped or imperfect beans."
+                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnSVJfxNLlq_CTsSVtW4aDHjU-Gdla4jkxXdtZs8ELSeXiaKlNEFIANqcVJbmUnJqLbaPse64gcPxWkBsfC2a2VVgJ7o_HQx5AouEC04dUa6zaiTpxPclQNK63AsWWeOGHQK2WLcR4yZ8pXZuErw0JNG6Cm-Q77eow7bD-u3xWXUUv9ZIuDu2WnpaH6a7TZK7bzREwifLcyoXjtW4a9YKqzXg7ONFDKvnsgXGQO8pf"
+                  />
+                </div>
+                <span class="font-label-sm text-label-sm text-primary uppercase font-mono mb-1">
+                  Supply Chain • Trade
+                </span>
+                <h3
+                  class="font-headline-sm text-headline-sm text-warm-ivory group-hover:text-primary transition-colors"
+                >
+                  Building Traceability from Farm to Port
+                </h3>
+                <p class="font-body-sm text-body-sm text-muted-gray mt-space-xs flex-1">
+                  Navigating the operational realities of modern direct export licenses, ECX
+                  dry-mill integration, and seamless container dispatch.
+                </p>
+                <div
+                  class="pt-space-md text-label-sm font-label-sm uppercase text-muted-gray group-hover:text-warm-ivory transition-colors"
+                >
+                  Read Dispatch →
+                </div>
+              </a>
+            </div>
+          </div>
+        </section>
+        <!-- =========================================================================
+       11. SECTION 11 — BUYER CALL TO ACTION ("LET'S TALK COFFEE")
+       High-conversion B2B export desk engagement card
+       ========================================================================= -->
+        <section
+          id="request-quote"
+          class="w-full bg-surface-container-lowest py-space-3xl px-margin md:px-margin-tablet lg:px-margin-desktop"
+        >
+          <div class="max-w-7xl mx-auto">
+            <div
+              class="bg-gradient-to-br from-surface-container-low via-surface-container to-surface-container-low p-6 sm:p-space-xl md:p-space-3xl relative overflow-hidden shadow-2xl"
+            >
+              <!-- Subtle Bronze Ambient Accent -->
+              <div
+                class="absolute -right-24 -bottom-24 w-96 h-96 rounded-full bg-primary/10 blur-3xl pointer-events-none"
+              ></div>
+              <div class="relative z-10 max-w-3xl space-y-space-md">
+                <span
+                  id="cms-cta-eyebrow"
+                  class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-mono"
+                >
+                  Direct Importer &amp; Roaster Inquiries
+                </span>
+                <h2
+                  id="cms-cta-title"
+                  class="font-headline-lg text-headline-lg-mobile md:text-headline-lg text-warm-ivory"
+                >
+                  Let's talk coffee.
+                </h2>
+                <p
+                  id="cms-cta-desc"
+                  class="font-body-md sm:font-body-lg text-body-md sm:text-body-lg text-on-surface-variant font-light leading-relaxed"
+                >
+                  Whether you are securing container-scale allocations for your specialty importing
+                  catalog or requesting verified 350g evaluation samples for your roasting lab, our
+                  export desk is ready to collaborate.
+                </p>
+                <!-- Conversion Actions Grid -->
+                <div
+                  class="pt-space-md flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 sm:gap-space-md"
+                >
+                  <button
+                    id="cms-cta-primary"
+                    type="button"
+                    onclick="window.openInquiryModal('quote', 'General')"
+                    class="w-full sm:w-auto justify-center inline-flex items-center gap-space-sm bg-[#B68B60] text-surface-container-lowest font-semibold px-space-lg py-4 font-label-md text-label-md uppercase tracking-wider hover:bg-primary transition-all shadow-md group"
+                  >
+                    <span>Request a Price Quote</span>
+                    <span
+                      class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1"
+                    >
+                      arrow_forward
+                    </span>
+                  </button>
+                  <button
+                    id="cms-cta-secondary"
+                    type="button"
+                    onclick="window.openInquiryModal('sample', 'General')"
+                    class="w-full sm:w-auto justify-center inline-flex items-center gap-space-sm bg-surface-container-highest text-warm-ivory px-space-lg py-4 font-label-md text-label-md uppercase tracking-wider hover:bg-surface-bright transition-colors"
+                  >
+                    <span class="material-symbols-outlined text-[18px]">science</span>
+                    <span>Request Evaluation Samples</span>
+                  </button>
+                  <button
+                    id="cms-cta-contact"
+                    type="button"
+                    onclick="window.openInquiryModal('contact', 'General')"
+                    class="w-full sm:w-auto justify-center inline-flex items-center gap-space-xs text-primary hover:text-warm-ivory font-label-md text-label-md uppercase tracking-wider transition-colors px-2 py-3 sm:py-4"
+                  >
+                    <span>Contact Export Team</span>
+                    <span class="material-symbols-outlined text-[16px]">mail</span>
+                  </button>
+                </div>
+                <!-- Trade Assurance Subtext -->
+                <div
+                  id="cms-cta-assurances"
+                  class="pt-space-lg grid grid-cols-1 sm:grid-cols-3 gap-space-sm text-muted-gray text-label-sm font-label-sm uppercase"
+                >
+                  <div class="flex items-center gap-space-xs">
+                    <span class="material-symbols-outlined text-primary text-[16px]">
+                      check_circle
+                    </span>
+                    <span>24–48h Sample Dispatch</span>
+                  </div>
+                  <div class="flex items-center gap-space-xs">
+                    <span class="material-symbols-outlined text-primary text-[16px]">
+                      check_circle
+                    </span>
+                    <span>FOB &amp; LC.TT.CIF Contract Flexibility</span>
+                  </div>
+                  <div class="flex items-center gap-space-xs">
+                    <span class="material-symbols-outlined text-primary text-[16px]">
+                      check_circle
+                    </span>
+                    <span>Full Origin Phytosanitary Cleared</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer id="contact" class="w-full bg-surface-container-lowest border-t border-surface-variant">
+      <div
+        class="max-w-7xl mx-auto px-margin md:px-margin-tablet lg:px-margin-desktop pt-space-3xl pb-space-2xl"
+      >
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-desktop mb-space-3xl"
+        >
+          <div class="lg:col-span-4 flex flex-col justify-between">
+            <div class="space-y-space-md">
+              <div class="flex items-center">
+                <a class="block" data-path="our-story" href="#hero-viewport">
+                  <img
+                    alt="Anis Bahar Coffee"
+                    class="h-12 md:h-14 w-auto opacity-95 object-contain"
+                    src="logo.png"
+                  />
+                </a>
+              </div>
+              <p
+                id="cms-footer-tagline"
+                class="font-headline-sm text-headline-sm text-primary italic max-w-sm"
+              >
+                From Origin, With Intention.
+              </p>
+              <p id="cms-footer-desc" class="font-body-md text-body-md text-muted-gray max-w-sm">
+                Emerging Ethiopian green coffee exporter serving international specialty roasters,
+                direct importers, and rigorous QC sensory labs worldwide.
+              </p>
+            </div>
+            <div
+              id="cms-trade-origins"
+              class="pt-space-lg text-label-sm font-label-sm text-outline uppercase tracking-wider"
+            >
+              Direct Trade Origin • GUJI • YIRGACHEFE • SIDAMA • DJIMMA • KEFFA • TEPPI •
+            </div>
+          </div>
+          <div class="lg:col-span-2 space-y-space-md">
+            <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest">
+              Explore
+            </div>
+            <ul class="space-y-space-sm">
+              <li class="font-body-sm text-body-sm">
+                <a
+                  class="text-on-surface-variant hover:text-warm-ivory transition-colors"
+                  data-path="our-farm"
+                  href="#our-farm"
+                >
+                  Farm Operations
+                </a>
+              </li>
+              <li class="font-body-sm text-body-sm">
+                <a
+                  class="text-on-surface-variant hover:text-warm-ivory transition-colors"
+                  data-path="quality-and-lab"
+                  href="#quality-and-lab"
+                >
+                  Quality &amp; Lab
+                </a>
+              </li>
+              <li class="font-body-sm text-body-sm">
+                <a
+                  class="text-on-surface-variant hover:text-warm-ivory transition-colors"
+                  data-path="cupping"
+                  href="#cupping"
+                >
+                  Sensory Cupping
+                </a>
+              </li>
+              <li class="font-body-sm text-body-sm">
+                <a
+                  class="text-on-surface-variant hover:text-warm-ivory transition-colors"
+                  data-path="export-lots"
+                  href="#export-lots"
+                >
+                  Green Coffee Catalogue
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="lg:col-span-3 space-y-space-md">
+            <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest">
+              Export &amp; Logistics
+            </div>
+            <ul class="space-y-space-sm">
+              <li class="font-body-sm text-body-sm">
+                <a
+                  class="text-on-surface-variant hover:text-warm-ivory transition-colors"
+                  data-path="global-trade"
+                  href="#global-trade"
+                >
+                  Export Standards &amp; Milling
+                </a>
+              </li>
+              <li class="font-body-sm text-body-sm">
+                <a
+                  class="text-on-surface-variant hover:text-warm-ivory transition-colors"
+                  data-path="global-trade"
+                  href="#global-trade"
+                >
+                  Container Logistics &amp; FOB
+                </a>
+              </li>
+              <li class="font-body-sm text-body-sm">
+                <button
+                  type="button"
+                  onclick="window.openInquiryModal('sample', 'General')"
+                  class="text-on-surface-variant hover:text-warm-ivory transition-colors text-left"
+                  data-path="request-quote"
+                >
+                  Sample Request Protocol
+                </button>
+              </li>
+              <li class="font-body-sm text-body-sm">
+                <button
+                  type="button"
+                  onclick="window.openInquiryModal('contact', 'General')"
+                  class="text-on-surface-variant hover:text-warm-ivory transition-colors text-left"
+                  data-path="contact"
+                >
+                  Trade &amp; Roaster Inquiries
+                </button>
+              </li>
+            </ul>
+          </div>
+          <div class="lg:col-span-3 space-y-space-md">
+            <div class="font-label-sm text-label-sm text-primary uppercase tracking-widest">
+              Trade Desk &amp; Office
+            </div>
+            <div class="space-y-space-sm">
+              <p class="font-body-sm text-body-sm text-muted-gray">
+                Addis Ababa, Ethiopia
+                <br />
+                <a
+                  id="cms-trade-address-link"
+                  href="https://maps.app.goo.gl/RGVC87J7JkkwQqcj7"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title="View location on Google Maps"
+                  class="inline-flex items-start gap-1.5 text-outline hover:text-primary transition-colors text-label-sm font-label-sm uppercase mt-1 group"
+                >
+                  <span class="material-symbols-outlined text-[15px] text-primary shrink-0 mt-0.5">
+                    location_on
+                  </span>
+                  <span id="cms-trade-address" class="group-hover:underline">
+                    Kirkos Sub city, Woreda 02, Bole Road, Bahar Building 6th floor Office No 601
+                  </span>
+                </a>
+              </p>
+              <div class="pt-space-xs">
+                <span class="text-label-sm font-label-sm text-outline uppercase block">
+                  Trade Inquiries
+                </span>
+                <button
+                  type="button"
+                  id="cms-trade-email"
+                  onclick="window.openInquiryModal('contact', 'Export Team Email')"
+                  class="font-body-md text-body-md text-warm-ivory hover:text-primary transition-colors text-left underline decoration-primary/40 underline-offset-4"
+                >
+                  inquiries@anisbahar.com
+                </button>
+              </div>
+              <div class="pt-space-xs">
+                <span class="text-label-sm font-label-sm text-outline uppercase block">
+                  Direct Call / WhatsApp Desk
+                </span>
+                <a
+                  id="cms-trade-whatsapp"
+                  class="inline-flex items-center gap-1.5 font-body-sm text-body-sm text-muted-gray hover:text-primary transition-colors"
+                  href="tel:+251935986444"
+                >
+                  <span class="material-symbols-outlined text-[15px] text-primary">call</span>
+                  <span>+251 93 598 6444</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div
+          class="pt-space-lg border-t border-surface-variant flex flex-col md:flex-row items-center justify-between gap-space-md text-center md:text-left"
+        >
+          <p class="font-label-sm text-label-sm text-muted-gray uppercase">
+            ©
+            <span id="year">2027</span>
+            All Rights Reserved Anis Bahar Coffee.
+          </p>
+
+          <div
+            class="flex flex-wrap items-center justify-center md:justify-end gap-4 sm:gap-space-lg"
+          >
+            <button
+              type="button"
+              onclick="window.openDocumentModal('provenance')"
+              class="font-label-sm text-label-sm text-muted-gray hover:text-primary uppercase transition-colors"
+              data-path="our-story"
+            >
+              Provenance
+            </button>
+            <button
+              type="button"
+              onclick="window.openDocumentModal('trade-terms')"
+              class="font-label-sm text-label-sm text-muted-gray hover:text-primary uppercase transition-colors"
+              data-path="global-trade"
+            >
+              Trade Terms
+            </button>
+            <button
+              type="button"
+              onclick="window.openDocumentModal('contact')"
+              class="font-label-sm text-label-sm text-muted-gray hover:text-primary uppercase transition-colors"
+              data-path="contact"
+            >
+              Contact
+            </button>
+            <a
+              class="font-label-sm text-label-sm text-primary/80 hover:text-primary uppercase transition-colors"
+              href="/admin"
+            >
+              Origin CMS
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- Mobile Menu Overlay -->
+    <div
+      id="mobile-overlay"
+      class="mobile-overlay-bg fixed inset-0 z-[60] bg-black/60 backdrop-blur-sm"
+    ></div>
+    <!-- Mobile Menu Drawer -->
+    <div
+      id="mobile-menu-drawer"
+      class="mobile-drawer fixed top-0 right-0 bottom-0 z-[70] w-80 max-w-[85vw] bg-surface-container-low border-l border-surface-variant/60 flex flex-col shadow-2xl"
+    >
+      <div class="h-20 flex items-center justify-between px-6 border-b border-surface-variant/60">
+        <span class="font-label-md text-label-md uppercase tracking-widest text-primary">Menu</span>
+        <button
+          id="mobile-menu-close"
+          class="p-2 text-on-surface-variant hover:text-primary transition-colors"
+          aria-label="Close menu"
+        >
+          <span class="material-symbols-outlined text-2xl">close</span>
+        </button>
+      </div>
+      <nav class="flex-1 flex flex-col py-8 px-6 space-y-1">
+        <a
+          class="mobile-nav-link text-on-surface-variant font-label-md text-label-md uppercase tracking-widest py-3.5 border-b border-surface-variant/30 hover:text-primary transition-colors"
+          data-nav-target="company-intro"
+          data-path="our-story"
+          href="#company-intro"
+        >
+          Our Story
+        </a>
+        <a
+          class="mobile-nav-link text-on-surface-variant font-label-md text-label-md uppercase tracking-widest py-3.5 border-b border-surface-variant/30 hover:text-primary transition-colors"
+          data-nav-target="our-farm"
+          data-path="our-farm"
+          href="#our-farm"
+        >
+          Farm &amp; Processing
+        </a>
+        <a
+          class="mobile-nav-link text-on-surface-variant font-label-md text-label-md uppercase tracking-widest py-3.5 border-b border-surface-variant/30 hover:text-primary transition-colors"
+          data-nav-target="quality-and-lab"
+          data-path="quality-and-lab"
+          href="#quality-and-lab"
+        >
+          Quality &amp; Cupping
+        </a>
+        <a
+          class="mobile-nav-link text-on-surface-variant font-label-md text-label-md uppercase tracking-widest py-3.5 border-b border-surface-variant/30 hover:text-primary transition-colors"
+          data-nav-target="export-lots"
+          data-path="export-lots"
+          href="#export-lots"
+        >
+          Export Lots
+        </a>
+      </nav>
+      <div class="p-6 border-t border-surface-variant/60">
+        <button
+          type="button"
+          onclick="window.openInquiryModal('quote', 'General')"
+          class="w-full inline-flex items-center justify-center bg-[#B68B60] text-surface-container-lowest font-semibold px-6 py-3.5 font-label-md text-label-md uppercase tracking-wider transition-all hover:bg-primary shadow-sm"
+          data-path="request-quote"
+        >
+          <span class="flex items-center gap-space-xs">
+            Request Quote
+            <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+          </span>
+        </button>
+      </div>
+    </div>
+    <!-- Full-Page Editorial Document Viewer (Provenance, Trade Terms, Contact, Sensory, Journal) -->
+    <div
+      id="document-modal"
+      class="hidden fixed inset-0 z-[85] bg-background overflow-y-auto flex flex-col"
+    >
+      <!-- Sticky Page Top Bar -->
+      <div
+        class="sticky top-0 z-20 bg-surface-container-low/95 backdrop-blur-md border-b border-surface-variant/60"
+      >
+        <div class="max-w-6xl mx-auto px-4 sm:px-8 h-20 flex items-center justify-between gap-4">
+          <div class="flex items-center gap-4 sm:gap-6">
+            <button
+              type="button"
+              id="close-document-modal-back"
+              class="inline-flex items-center gap-2 text-xs sm:text-sm font-label-sm uppercase tracking-wider text-primary hover:text-warm-ivory transition-colors"
+            >
+              <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+              <span>Back to Main Page</span>
+            </button>
+            <span class="hidden md:inline-block h-5 w-px bg-surface-variant"></span>
+            <img
+              alt="Anis Bahar Coffee"
+              class="hidden md:block h-10 w-auto object-contain"
+              src="logo.png"
+            />
+          </div>
+          <div class="flex items-center gap-2 sm:gap-3">
+            <button
+              type="button"
+              onclick="window.print()"
+              class="inline-flex items-center gap-1.5 px-3 py-2 bg-surface-container hover:bg-surface-container-high border border-surface-variant text-xs font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors"
+              title="Print / Save as PDF"
+            >
+              <span class="material-symbols-outlined text-[16px]">print</span>
+              <span class="hidden sm:inline">Print / PDF</span>
+            </button>
+            <button
+              type="button"
+              id="close-document-modal"
+              class="p-2 text-muted-gray hover:text-warm-ivory transition-colors"
+              aria-label="Close document"
+            >
+              <span class="material-symbols-outlined text-2xl">close</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Full Page Content Container -->
+      <article class="flex-1 w-full max-w-4xl mx-auto px-5 sm:px-8 py-10 sm:py-16 space-y-8">
+        <header class="space-y-3 border-b border-surface-variant/60 pb-8">
+          <span
+            id="doc-modal-eyebrow"
+            class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-mono block"
+          >
+            Official Origin Dossier
+          </span>
+          <h1
+            id="doc-modal-title"
+            class="font-display text-3xl sm:text-5xl text-warm-ivory leading-tight"
+          >
+            Document Title
+          </h1>
+        </header>
+        <div
+          id="doc-modal-body"
+          class="space-y-6 text-on-surface-variant font-body-md sm:font-body-lg leading-relaxed"
+        ></div>
+        <div
+          class="pt-8 border-t border-surface-variant/60 flex flex-col sm:flex-row sm:items-center justify-between gap-4"
+        >
+          <span class="font-label-sm text-label-sm uppercase text-muted-gray font-mono">
+            Anis Bahar Specialty Coffee Exporters • Addis Ababa
+          </span>
+          <div class="flex flex-wrap items-center gap-3">
+            <button
+              type="button"
+              id="doc-modal-cta"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#B68B60] hover:bg-primary text-surface-container-lowest font-semibold px-6 py-3.5 font-label-sm text-label-sm uppercase tracking-wider transition-colors"
+            >
+              <span>Request Trade Desk Follow-Up</span>
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <!-- Go to Top Floating Button -->
+    <button
+      id="go-to-top-btn"
+      type="button"
+      aria-label="Go to top"
+      title="Back to Top"
+      class="fixed bottom-5 right-5 z-40 w-12 h-12 rounded-full bg-surface-container-low/95 backdrop-blur-md border border-primary/50 text-primary hover:bg-[#B68B60] hover:text-surface-container-lowest shadow-2xl flex items-center justify-center transition-all"
+    >
+      <span class="material-symbols-outlined text-xl">arrow_upward</span>
+    </button>
+    <!-- B2B Quote & Sample Request Modal (Wider + Mobile Friendly) -->
+    <div
+      id="inquiry-modal"
+      class="hidden fixed inset-0 z-[80] bg-black/75 backdrop-blur-sm flex items-center justify-center p-3 sm:p-6"
+    >
+      <div
+        class="bg-surface-container-low border border-outline-variant/60 max-w-2xl w-full max-h-[92vh] overflow-y-auto p-5 sm:p-8 lg:p-10 shadow-2xl space-y-6 relative"
+      >
+        <button
+          type="button"
+          id="close-inquiry-modal"
+          class="absolute top-5 right-5 text-muted-gray hover:text-warm-ivory transition-colors"
+          aria-label="Close modal"
+        >
+          <span class="material-symbols-outlined">close</span>
+        </button>
+        <div class="space-y-1">
+          <span
+            class="font-label-sm text-label-sm uppercase tracking-widest text-primary font-mono"
+          >
+            B2B Export Desk
+          </span>
+          <h3 id="inquiry-modal-title" class="font-headline-md text-headline-md text-warm-ivory">
+            Request Quote / Evaluation Sample
+          </h3>
+          <p class="font-body-sm text-body-sm text-muted-gray">
+            Submissions are routed directly to our Addis Ababa Export Desk.
+          </p>
+        </div>
+        <form id="inquiry-form" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block font-label-sm text-label-sm uppercase text-muted-gray mb-1">
+                Inquiry Type
+              </label>
+              <select
+                id="inq-type"
+                class="w-full bg-surface-container border border-surface-variant text-warm-ivory text-sm px-3 py-2.5 focus:outline-none focus:border-primary"
+              >
+                <option value="quote">Price Quote (FOB / CIF)</option>
+                <option value="sample">350g Evaluation Sample</option>
+                <option value="contact">General Trade Inquiry</option>
+              </select>
+            </div>
+            <div>
+              <label class="block font-label-sm text-label-sm uppercase text-muted-gray mb-1">
+                Target Lot
+              </label>
+              <input
+                id="inq-lot"
+                type="text"
+                class="w-full bg-surface-container border border-surface-variant text-primary font-mono text-sm px-3 py-2.5 focus:outline-none focus:border-primary"
+                value="General"
+              />
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block font-label-sm text-label-sm uppercase text-muted-gray mb-1">
+                Your Name *
+              </label>
+              <input
+                id="inq-name"
+                required
+                type="text"
+                placeholder="Full Name"
+                class="w-full bg-surface-container border border-surface-variant text-warm-ivory text-sm px-3 py-2.5 focus:outline-none focus:border-primary"
+              />
+            </div>
+            <div>
+              <label class="block font-label-sm text-label-sm uppercase text-muted-gray mb-1">
+                Work Email *
+              </label>
+              <input
+                id="inq-email"
+                required
+                type="email"
+                placeholder="buyer@roastery.com"
+                class="w-full bg-surface-container border border-surface-variant text-warm-ivory text-sm px-3 py-2.5 focus:outline-none focus:border-primary"
+              />
+            </div>
+          </div>
+          <div>
+            <label class="block font-label-sm text-label-sm uppercase text-muted-gray mb-1">
+              Company / Roastery
+            </label>
+            <input
+              id="inq-company"
+              type="text"
+              placeholder="Roastery or Importer Name"
+              class="w-full bg-surface-container border border-surface-variant text-warm-ivory text-sm px-3 py-2.5 focus:outline-none focus:border-primary"
+            />
+          </div>
+          <div>
+            <label class="block font-label-sm text-label-sm uppercase text-muted-gray mb-1">
+              Volume, Destination Port &amp; Notes
+            </label>
+            <textarea
+              id="inq-message"
+              rows="3"
+              placeholder="e.g. 1x20ft FCL FOB Djibouti or 350g green sample to Rotterdam..."
+              class="w-full bg-surface-container border border-surface-variant text-warm-ivory text-sm px-3 py-2.5 focus:outline-none focus:border-primary"
+            ></textarea>
+          </div>
+          <div
+            id="inq-feedback"
+            class="hidden text-xs font-mono p-3 bg-surface-container text-primary"
+          ></div>
+          <button
+            id="inq-submit-btn"
+            type="submit"
+            class="w-full py-3.5 bg-[#B68B60] hover:bg-primary text-surface-container-lowest font-semibold font-label-md text-label-md uppercase tracking-wider transition-colors"
+          >
+            Submit Trade Request
+          </button>
+        </form>
+      </div>
+    </div>
+    <div
+      id="offline-status-banner"
+      class="hidden fixed bottom-6 left-6 z-[55] px-4 py-2 bg-charcoal-dark/95 border border-primary/40 text-warm-ivory text-xs font-mono shadow-xl backdrop-blur-md"
+    ></div>
+    <script defer src="assets/js/shader.js"></script>
+    <script defer src="assets/js/storefront.js"></script>
+  </body>
+</html>

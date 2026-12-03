@@ -1,0 +1,14 @@
+{
+  "name": "anis-bahar-coffee",
+  "version": "1.0.0",
+  "description": "Anis Bahar Ethiopian Specialty Coffee - Dynamic Platform & Origin CMS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "format": "prettier --write index.html admin.html server.js sw.js vercel.json manifest.webmanifest package.json \"assets/**/*\" \"lib/**/*.js\" \"api/**/*.js\" data/site-data.json"
+  },
+  "devDependencies": {
+    "prettier": "^3.4.2"
+  }
+}

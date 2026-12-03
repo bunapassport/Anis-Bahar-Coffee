@@ -1,0 +1,303 @@
+{
+  "hero": {
+    "eyebrow": "Origin Direct • GUJI • YIRGACHEFE • SIDAMA • DJIMMA • KEFFA • TEPPI • ",
+    "headlineLead": "FROM ORIGIN,",
+    "headlineAccent": "WITH INTENTION.",
+    "narrative": "Rooted in Ethiopian coffee and guided by a commitment to quality, Anis Bahar Coffee is building rigorous direct connections between coffee origin and the global specialty market.",
+    "primaryCtaText": "Explore Export Lots",
+    "primaryCtaLink": "#export-lots",
+    "secondaryCtaText": "Discover Our Story",
+    "secondaryCtaLink": "#company-intro",
+    "shaderLive": true,
+    "mistDensity": 65,
+    "driftSpeed": 0.12,
+    "colorGrading": "Bahar Tan & Smoke",
+    "backgroundImage": "https://lh3.googleusercontent.com/aida-public/AB6AXuC2K1Y5E-PcQBa6QcsVwP9rmy-2dxvgHY0oc61NsRnjE9o6689m8Mv-c-gUCde7AKkrITvEJPyhxjrFYHqjetmmzBJ7ehiGUaPAcfC3_-XaKHxEZ2m8SkPIs3Nupc5VuFEFXaiYvU_qBH0I6pqpAtBxDMKPcjD-prFNeY44V0NMZl2yBvQ9jFldaKy8_JJrk_cQd0xHLmeDssjvRkiqLN3EIkd-UQk9cHOpHlDT-xVj",
+    "badges": [
+      {
+        "label": "Export Standard",
+        "icon": "verified",
+        "title": "SCA Specialty Grade",
+        "subtitle": "Score Threshold 86.0+ pts minimum"
+      },
+      {
+        "label": "Harvest Cycle",
+        "icon": "calendar_today",
+        "title": "2026 / 2027 Crop Available",
+        "subtitle": "Current Main Season • Fresh Milling"
+      },
+      {
+        "label": "Packaging Protocol",
+        "icon": "inventory",
+        "title": "GrainPro • 60kg / 30kg Jute",
+        "subtitle": "Hermetic Barrier Standard Export"
+      }
+    ]
+  },
+  "company": {
+    "eyebrow": "The Anis Bahar Proposition",
+    "headlineLead": "A company built around",
+    "headlineAccent": "coffee origin and rigor.",
+    "introText": "An emerging Ethiopian coffee exporter rooted in primary agrarian stewardship. We pair origin cultivation with dedicated laboratory moisture analysis, rigorous physical screening, and certified SCA cupping standards.",
+    "pillars": [
+      {
+        "badge": "01 / Provenance",
+        "title": "OUR FARMERS",
+        "description": "Cultivation, terroir calibration, and direct connection to Ethiopian micro-climates. Developing traceable farm infrastructure from tree to harvest.",
+        "ctaText": "Explore Farm Operations",
+        "link": "#our-farm",
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAbdBptCFuv8XPxUQVZYKZ64fkkR5jmRru-Kw6HTGX8bMuMo4m8PbaKld4OTm8J0N98JUzLiwrPQex8z_vZDngpFi2hx1H88f4FrKrlT9EDwo79TJnsNIEGzdwupCv-uKuxB-6O_0VT55KieDfYhbUnqu4j3CnyDe3eqpwq-Y7DyHTb-KzgD8vd8tLJ-O9qtz9cfTEF161VGLTrYsIZHa7XBjsDKDErLjg1Tv8kKEUR"
+      },
+      {
+        "badge": "02 / Analysis",
+        "title": "Our Laboratory",
+        "description": "Precision moisture metering (target 9.0% – 12.0%), green bean density calibration, screen-size distribution, and strict defect count per 350g sample.",
+        "ctaText": "Inspect Lab Protocols",
+        "link": "#quality-and-lab",
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDWE9mgqY2-_DADfV4T22nxzlVnAWJaiaRyef54H3SngAqpocvpuuqkq1f2UghlCWCnvAO7HpnKpqfeGqKDPXs05FZBjHbj39zhZF6oLMX3-brB2CCjyzPjty_wqw6tL1C0-J4boVjLYSobERiRfJpQrofRwltyDXAm5c4TmO6ncHY4Ojrvd0MOQzIIQ8LVotDcx1fV5HSewt_rnT3BIfmLSEdPy6n6h8EaqYx5c1f7"
+      },
+      {
+        "badge": "03 / Sensory",
+        "title": "Our Cupping",
+        "description": "Blind sensory scoring under SCA standards. From dry fragrance assessment to crust break and cooling sweetness, documenting repeatable cup profiles.",
+        "ctaText": "View Cupping Profiles",
+        "link": "#cupping",
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuApFkIqyCDDkezQtbNL8YRw16SEzWoN6V59R0PbDjdivZmZ4GNEfgH1K2fekrVvyK3VXLDO5igxL_F_Xii2MgOBmWByS1Kov0-eqkD3JS40gYaYUgWCe4zsFtK72eGspWQuKI0dwRmakrBxS0JmwdBZ_nOluX8fBjXUjVa8HQXH8x1c1HcUFVHK74c9Oj4C6_12x5t_IKtE90wao6MOky3NeTmlc8hTWBUxTkwaU4Rd"
+      }
+    ]
+  },
+  "journey": {
+    "eyebrow": "Full Traceability Pipeline",
+    "title": "The Farm-to-Export Journey",
+    "subtitle": "A continuous, documented chain of custody engineered to preserve volatile terroir aromatics and deliver export-compliant consistency.",
+    "steps": [
+      {
+        "num": "01",
+        "icon": "psychiatry",
+        "title": "Origin & Soil",
+        "description": "Indigenous forest shade management and volcanic mineral soil enrichment."
+      },
+      {
+        "num": "02",
+        "icon": "nutrition",
+        "title": "Selective Harvest",
+        "description": "Hand-picked crimson cherries measured via Brix refractometer for optimal sugar maturity."
+      },
+      {
+        "num": "03",
+        "icon": "water_drop",
+        "title": "Refined Processing",
+        "description": "Washed and natural lots dried evenly on raised African beds with constant hand rotation."
+      },
+      {
+        "num": "04",
+        "icon": "science",
+        "title": "Lab QC & Sizing",
+        "description": "Density, water activity (aW), moisture inspection (9.0% – 12.0%), and defect grading."
+      },
+      {
+        "num": "05",
+        "icon": "coffee",
+        "title": "Sensory Cupping",
+        "description": "Multi-pass blind scoring in our Addis Ababa lab to establish clean cupping profiles."
+      },
+      {
+        "num": "06",
+        "icon": "sailing",
+        "title": "Export Logistics",
+        "description": "GrainPro sealed liners, phytosanitary clearance, and coordinated transport via Port of Djibouti."
+      }
+    ]
+  },
+  "farm": {
+    "eyebrow": "Origin Provenance",
+    "title": "Where our coffee begins.",
+    "description": "The foundation of Anis Bahar Coffee is rooted directly in the fertile volcanic microclimates of Ethiopia. We believe true specialty grade coffee cannot be brokered from a distance—it requires primary presence at the farm, understanding seasonal weather patterns, flowering cycles, and soil vitality.",
+    "traceabilityText": "Origin Direct Estate • Southern / Western Ethiopian Highlands",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAPMHqUg4neKbVXtMon_1AjOXVx-sUrs_NL2Ko7BOwGXqZ12F2NQ9pp8tcsaKX7Q13C3fhgcaillhtK9HFCHtvenxW7mOJmTubizG2wUsQ1FELSWr7YOr7JJEr83LVHuWd8hS90Tk1zD-0MwY6Phs4hVtgKfFpixaS8JzGKWqj5eWChArecnJgRT4nLjgF0fhTaQoQ28pOkW0lno9Q0D3wZNoDqUjpUMQV8i3xB9xVX",
+    "location": "Farm location — to be confirmed via registration",
+    "terroir": "Altitude range 1,900 – 2,250 MASL — to be confirmed",
+    "varieties": "Indigenous Ethiopian Heirloom - 74110 | 74112 — to be confirmed",
+    "harvestProtocol": "100% Selective Hand-Picking",
+    "ctaText": "Explore OUR FARMERS Operations"
+  },
+  "processing": {
+    "eyebrow": "Micro-Station Processing",
+    "title": "Every step shapes the final cup.",
+    "subtitle": "Processing is not simply an agricultural necessity—it is the deliberate stewardship of sweetness, enzymatic clarity, and cup stability.",
+    "methods": [
+      {
+        "icon": "waves",
+        "title": "Washed Preparation",
+        "description": "Clean depulping, controlled cold-water fermentation for 36–48 hours, followed by grade-separated washing channel grading for pristine citric clarity.",
+        "note": ""
+      },
+      {
+        "icon": "wb_sunny",
+        "title": "Natural Sundried",
+        "description": "Whole crimson cherries laid in thin single layers on elevated African bamboo beds. Raked continuously every 30 minutes for 18–24 days.",
+        "note": ""
+      },
+      {
+        "icon": "air",
+        "title": "Shade Resting",
+        "description": "During peak midday solar hours, beds are shrouded in UV netting to prevent cellular shock, ensuring uniform cellular moisture migration.",
+        "note": ""
+      },
+      {
+        "icon": "inventory_2",
+        "title": "Parchment Conditioning",
+        "description": "Conditioning in parchment for 60 to 90 days inside temperature-monitored dark storage before dry milling to preserve vitality.",
+        "note": ""
+      }
+    ]
+  },
+  "quality": {
+    "eyebrow": "Technical Inspection",
+    "title": "Quality is a process.",
+    "description": "We do not rely on assumptions. Prior to green coffee packaging, every lot undergoes exhaustive physical laboratory analysis to evaluate density, moisture equilibrium, and grade defect tolerances.",
+    "moistureTarget": 10.8,
+    "moistureRangeLabel": "% Moisture (Target: 9.0% – 12.0%)",
+    "moistureDesc": "Controlled using certified dielectric moisture meters calibrated against ambient Ethiopian highland humidity.",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBCQ2qxnv60-JzUY4u-6RUMLb-vPJO1EzhmUGm3dSAz79ChPKq6czXHBceFH8hMQJz5CsWEvGD3eud4ZnSWzc9mxe9qsLgqdn3Q4yERcbMKim4GovdHdxa_dukUv9ZW7TvPhD5otst_0j5uMk7-Y9efDwFB4_6gj7xWmwCwCv3mXMouloPzSVqn_jAcHK-7_ZURJsxO1C-DQKm3bOrt8VLpTcjSEK51DFscYk-ACfsb",
+    "screenCalibration": "14 / 15 / 16 Mesh",
+    "waterActivity": "0.53 – 0.58 aW",
+    "sampleId": "AB-QC-2027-046",
+    "sampleOrigin": "Yirgacheffe Grade 1 Special Prep",
+    "primaryDefects": "0 Primary Defects",
+    "secondaryDefects": "≤ 3 Secondary Defects (Pass Grade 1)",
+    "density": "710 g/L (High Grown Density)",
+    "odorColor": "Clean, fresh, characteristic jade-bluish"
+  },
+  "cupping": {
+    "eyebrow": "Sensory Protocol",
+    "title": "Discover the character of every cup.",
+    "description": "Following official SCA cupping protocols, our sensory panel evaluates dry aroma, crust break, acidity structure, flavor intensity, balance, and clean aftertaste.",
+    "noticeTitle": "Integrity Notice",
+    "noticeText": "Verified cupping notes and official lot scores will be published as harvest laboratory evaluations conclude. We do not publish arbitrary or unverified scores.",
+    "ctaText": "View Sensory Methodology",
+    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuA25ZAGjz-J0cLPir0Ida1rQ7qab546qDhFCIPWABk3107gbHOlqcqv_ey2jB4mOXn_Zvc6SgOjG2Ke7ZYE8WGoSinzD5uSfYt4h7AI6znyQ6FBq4k3vJHDlCrZYvC1df-nDFEKLfHotD2wN2rosW4rYsIh3SMlORXJxv0K5FPPqPbrNaQGA3Oj1pKd95uMxmqBr9NxPCGVI9rZmwwqj8X6rbeZTbXdiXeNHrxhu_7X",
+    "stages": [
+      {
+        "stage": "Stage 01",
+        "title": "Dry Fragrance",
+        "description": "Sample roasted 8–24 hours prior; ground 15 min before evaluation."
+      },
+      {
+        "stage": "Stage 02",
+        "title": "Crust Break",
+        "description": "93°C water infusion. 4-minute steep before breaking surface."
+      },
+      {
+        "stage": "Stage 03",
+        "title": "Aspiration",
+        "description": "Continuous sensory scoring as temperature drops to 70°C and 40°C."
+      }
+    ]
+  },
+  "lotsSection": {
+    "eyebrow": "Available Green Coffee Catalogue",
+    "titleLead": "Ethiopian coffee.",
+    "titleAccent": "Ready for the world.",
+    "description": "B2B specialty lots prepared for international green coffee importers, commercial roasting programs, and micro-roaster allocations."
+  },
+  "lots": [
+    {
+      "id": "AB-01",
+      "ref": "LOT REF: AB-01",
+      "status": "Sample Ready",
+      "name": "Yirgacheffe G1 Washed",
+      "details": "Heirloom Cultivar • 1,950 – 2,200 MASL",
+      "process": "Fully Washed / Raised Beds",
+      "crop": "2026 / 2027 Crop",
+      "packaging": "60kg / 30kg GrainPro + Jute",
+      "spec": "Moisture 10.9% | Screen 15+",
+      "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCQx4RLz_0Ep8zQqOM4rgMwGraoaZzmdpOmAlTrswtupgFzMKYAo5Ebs3MwCeHiGnVKdLPFYVjZByjN-vNrxl_OqqhjJpaNq1XDJOERIh-8AROEVOdzJVYYuBiNs_EWHzT1kPurSdAQnwoMjjRbwK_p1fBSpk8yDQEflGgjsh-RjMjn1Y7DBY9IfzAVkQ6GPP6Th3IQq4Z1uWwAEB9G4zruHRbpgjPIlJc74SIixq-0"
+    },
+    {
+      "id": "AB-02",
+      "ref": "LOT REF: AB-02",
+      "status": "Sample Ready",
+      "name": "Guji Hambela G1 Natural",
+      "details": "Indigenous Heirloom • 2,000 – 2,250 MASL",
+      "process": "Slow Sundried Natural",
+      "crop": "2026 / 2027 Crop",
+      "packaging": "60kg GrainPro Liner",
+      "spec": "Moisture 11.2% | Screen 15+",
+      "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCG13OBteMceYP1e2WtDRyKWsypQ-2GKjPtpcIFB7Os7uUKydTVkD0HPVPLtYKCvqMvwIqDORLPjv49BSvT1Dw1UvAHPd5qoY7DVsKYWkfTN7n6di2X1v4L8epbsCi3FV0t3Vj1-oiCCQAujjpadn6NJqh22rrOxoktx44BDXatYx8Wn5ZCGb-LmOpSItupa6LbyErOaIINZ_LeH1N_zwhilVh7SysETqzgWvz52rrs"
+    },
+    {
+      "id": "AB-03",
+      "ref": "LOT REF: AB-03",
+      "status": "In Preparation",
+      "name": "Sidama Bensa G2 Washed",
+      "details": "Mixed Heirloom • 1,900 – 2,100 MASL",
+      "process": "Fully Washed / Double Ferment",
+      "crop": "2026 / 2027 Crop",
+      "packaging": "60kg Standard Jute / GrainPro",
+      "spec": "Moisture 11.0% | Grade 2 Spec",
+      "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDj-lumlxlC08mzn_HLClLvyWpmqXgDBQ8EYIcledoJ0jc49XgP60gQnyRW7n2x7KMU6RvV3t8ol-55HD9-J_JKFQ6N-K63L539-IPtof7ofcWmCJ38ovKqHI3J6qbvQ4tUd5IRJKlI5rZctiiOaAkq3YO3WRQ9YAdUxcAORybLazQNrBINA28kXt6LLkl65X8TlztyAoVuqiBb1kh4iOtk8_vySm8wPRpkfomLM-ht"
+    }
+  ],
+  "trade": {
+    "eyebrow": "Trade Desk • Global Ambition",
+    "titleLead": "From Ethiopian origin",
+    "titleAccent": "to global destinations.",
+    "description": "Structured export logistics designed for international green coffee importers, roaster co-ops, and boutique specialty sourcing networks. Coordinated from Addis Ababa through the direct Port of Djibouti maritime corridor.",
+    "address": "Kirkos Sub city, Woreda 02, Bole Road, Bahar Building 6th floor Office No 601",
+    "mapsUrl": "https://maps.app.goo.gl/RGVC87J7JkkwQqcj7",
+    "city": "Addis Ababa, Ethiopia",
+    "email": "inquiries@anisbahar.com",
+    "whatsapp": "+251 93 598 6444",
+    "originsStrip": "Direct Trade Origin • GUJI • YIRGACHEFE • SIDAMA • DJIMMA • KEFFA • TEPPI •",
+    "contractTerms": "FOB Djibouti & LC.TT.CIF Contract Terms",
+    "footerTagline": "From Origin, With Intention.",
+    "footerDescription": "Emerging Ethiopian green coffee exporter serving international specialty roasters, direct importers, and rigorous QC sensory labs worldwide.",
+    "destinations": ["ASIA •", "EUROPE •", "MIDDLE EAST •"]
+  },
+  "journal": {
+    "eyebrow": "Dispatches From Origin",
+    "title": "The Anis Bahar Journal.",
+    "subtitle": "Field notes on harvest cycles, post-harvest drying science, and origin logistics.",
+    "entries": [
+      {
+        "id": "journal-1",
+        "tag": "Origin Narrative • Field Note",
+        "title": "The Rhythm of Ethiopian Harvest",
+        "summary": "Understanding the correlation between high elevation night temperatures and slow sugar development in highland cherries.",
+        "content": "Across Ethiopia’s southern and western highlands (1,900–2,250 MASL), cool nocturnal temperatures slow cherry maturation, extending carbohydrate and organic acid accumulation inside the seed. Our selective hand-picking teams pass through shaded heirloom plots multiple times across the harvest window, measuring cherry Brix levels to ensure only deep crimson, peak-sugar fruit enters the wet mill or raised drying beds.",
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAcUFMr_EbOHxMI6OO90GLEOj2cg0za-XimjMrsD8rofiyw_gzjcWfNAwwGdcT1yON6Ygv2TPsmzp5YHDybbbrnvqBXQ4QCCTXC8Cby4yNC3HjCU8VZkcLUCm4B7y2diqKzgvRLACjesSGtJ8ZBxl3znmAcze_x-A023i5PcFmZqQ2abxFBryBB3K029WAr1x6gtEGn06CO6br_XUdMxT26mXRnpTRcZCV1m_VEn_M0"
+      },
+      {
+        "id": "journal-2",
+        "tag": "Sensory & QC • Laboratory",
+        "title": "Inside the Cupping Room: Moisture and Density",
+        "summary": "Why linear drying curves and water activity equilibrium below 0.60 aW are paramount for preventing green fading across oceanic transit.",
+        "content": "Green coffee stability across weeks of maritime transit through the Red Sea and Suez or Indian Ocean corridors depends on cellular moisture equilibrium—not merely surface moisture readings. By shading raised beds during peak solar intensity and conditioning parchment for 60–90 days prior to milling, we maintain water activity between 0.53 and 0.58 aW and bulk green density near 710 g/L, protecting vibrant florals and clean acidity on arrival.",
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuBH4t8Tr6A0SX3ne9PW3kBwyglzyc8vW608NxhGh94dNWMkDw58HsJBc3q5kyeoPS9FwOFl8KtGDNKso8m4cK10uvmqwixcwJCLXLo_JLb_CYEoDb3p9NQecyfb3XAHNJkcrjbaSMHUdB8tqcoegSttbGG_dy1gx4ZgNXkkjTbpQbw55DftdXaJQrRMsVzK6yxonjCf1jOBaewOafHjqECOKgcr-TrWEfulTAN1eQdk"
+      },
+      {
+        "id": "journal-3",
+        "tag": "Supply Chain • Trade",
+        "title": "Building Traceability from Farm to Port",
+        "summary": "Navigating the operational realities of modern direct export licenses, ECX dry-mill integration, and seamless container dispatch.",
+        "content": "Direct Ethiopian green coffee export demands seamless coordination between regional washing stations, dry milling lines in Addis Ababa, phytosanitary inspection teams, and container stuffing for the Djibouti corridor. Each lot carries full lot-reference tagging from parchment intake through GrainPro hermetic bagging so international roasters receive consistent, auditable origin lots.",
+        "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuAnSVJfxNLlq_CTsSVtW4aDHjU-Gdla4jkxXdtZs8ELSeXiaKlNEFIANqcVJbmUnJqLbaPse64gcPxWkBsfC2a2VVgJ7o_HQx5AouEC04dUa6zaiTpxPclQNK63AsWWeOGHQK2WLcR4yZ8pXZuErw0JNG6Cm-Q77eow7bD-u3xWXUUv9ZIuDu2WnpaH6a7TZK7bzREwifLcyoXjtW4a9YKqzXg7ONFDKvnsgXGQO8pf"
+      }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Direct Importer & Roaster Inquiries",
+    "title": "Let's talk coffee.",
+    "description": "Whether you are securing container-scale allocations for your specialty importing catalog or requesting verified 350g evaluation samples for your roasting lab, our export desk is ready to collaborate.",
+    "primaryBtnText": "Request a Price Quote",
+    "secondaryBtnText": "Request Evaluation Samples",
+    "contactBtnText": "Contact Export Team",
+    "assurances": [
+      "24–48h Sample Dispatch",
+      "FOB & LC.TT.CIF Contract Flexibility",
+      "Full Origin Phytosanitary Cleared"
+    ]
+  },
+  "inquiries": []
+}
